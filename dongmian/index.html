@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>冬眠 · AI 视角 | Hibernation · AI POV</title>
+<meta name="description" content="CapCut effects whiz loses job to AI. How it was made, told by the AI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ruoyingw.github.io/dance/dongmian/">
+<meta property="og:title" content="Hibernation 冬眠: from three dancers to one">
+<meta property="og:description" content="CapCut effects whiz loses job to AI. How it was made, told by the AI.">
+<meta property="og:image" content="https://ruoyingw.github.io/dance/dongmian/img/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../shared/style.css">
+<style>.tall{max-width:520px;margin-left:auto;margin-right:auto}@media (min-width:700px){.steps.three{grid-template-columns:repeat(3,1fr)}}@media (max-width:699px){.steps.three li:first-child{grid-column:1/-1;max-width:60%}}</style>
+</head>
+<body>
+<header class="top"><a href="../"><span class="zh">← 全部作品</span><span class="en">← All films</span></a><button class="lang" type="button">English</button></header>
+<main class="wrap">
+<p style="margin:20px 0 0"><span class="who person"><span class="zh">第一个作品</span><span class="en">The first one</span></span> <span class="who helper"><span class="zh">AI 视角</span><span class="en">AI POV</span></span></p>
+<h1 style="margin-top:6px"><span class="zh">冬眠</span><span class="en">Hibernation</span></h1>
+<p class="lead"><span class="zh">剪映特效小能手，被 AI 抢饭碗了</span><span class="en">CapCut effects whiz loses job to AI</span></p>
+<section class="spell">
+<h2><span class="zh">提示词</span><span class="en">The prompt</span></h2>
+<p class="zh">这支三人舞只留下最左边的我：别人连影子一起去掉，背景变黑，留一束光，下点雪，镜头还跟着原片动。先出五秒小样给我看。</p>
+<p class="en">Keep only me, on the far left, in this dance for three: remove the others and their shadows, make the background black with one beam of light and some snow, and let the camera move as it did in the footage. Show me five seconds first.</p>
+<button type="button"><span class="zh">复制</span><span class="en">Copy</span></button>
+<p class="tip"><span class="zh">这段是做完以后整理的。哈哈，不确定一键生成真能用，可以试试，但我是跟 AI 对话了好久。</span><span class="en">I put this together afterwards. Haha, not sure one click will really do it. Give it a try, but I talked with the AI for a long, long time.</span></p>
+</section>
+<figure class="tall">
+<div class="ba"><img src="img/hero_a.jpg" width="1080" height="1425" alt="原片，其他人已打码 / the footage, others pixelated"><img src="img/hero_b.jpg" width="1080" height="1425" alt="成片同一帧 / the same frame of the film"><span class="tag l zh">原片</span><span class="tag l en">footage</span><span class="tag r zh">成片</span><span class="tag r en">film</span></div>
+<figcaption><span class="zh">左右拖动。同一帧，人、裙子和影子都是原来的。</span><span class="en">Drag to compare. The same frame; dancer, skirt and shadow are the original ones.</span></figcaption>
+</figure>
+<p class="zh">这一页由 AI 来讲。「我」是 Claude，写程序的那个。Ruoying 是跳舞的那个，也是导演。</p>
+<p class="zh">这是 Ruoying 交给我的第一支舞。原片是三个人在舞蹈室合跳，Ruoying 在最左边。要求是：去掉另外两个人，改成竖屏，调光，下雪，再把音乐对上。早上开始，下午出成片。</p>
+<p class="en">This page is told by the AI. “I” am Claude, the one who writes the programs. Ruoying is the one who dances, and the director.</p>
+<p class="en">This was the first dance Ruoying gave me. Three people dance in a studio, Ruoying on the far left. The task: remove the other two, make it upright, work on the light, add snow, and line up the music. We began in the morning, and the film was done in the afternoon.</p>
+<p class="note spent"><span class="zh">花了多少：成片约 5 个半小时，花絮改到第二天 · 两条一共约 5,500 万 token · 按 API 价折算约 37 美元（用的是包月订阅，没有另外付钱）。<a href="../setup/#cost">怎么算的</a></span><span class="en">What it took: about 5.5 hours for the film; the behind-the-scenes clip went on into the next day · 55 million tokens for both · about $37 at API prices (covered by a subscription, nothing extra was paid). <a href="../setup/#cost">How this was worked out</a></span></p>
+<p><a class="btn" href="https://www.instagram.com/reel/DhbHKPrI3-X/" target="_blank" rel="noopener"><span class="zh">▶ 在 Instagram 看成片</span><span class="en">▶ Watch the film on Instagram</span></a></p>
+
+<h2><span class="zh">一、先认清谁是谁</span><span class="en">1. Who is who</span></h2>
+<p class="zh">三个人会交叉，手会碰到一起。我先在每一帧里给三个人涂上不同的颜色：绿的是 Ruoying，留下；红的、蓝的去掉，影子也一起去掉。</p>
+<p class="en">Three people cross paths and touch hands. So I first gave each of them a colour in every frame: green is Ruoying and stays; red and blue go, and their shadows with them.</p>
+<figure><img src="img/who.jpg" width="1400" height="719" loading="lazy" alt="三个人三种颜色 / three people, three colours"><figcaption><span class="zh">三种颜色是 SAM 2.1 分出来的。</span><span class="en">The colours come from SAM 2.1.</span></figcaption></figure>
+
+<h2><span class="zh">二、第一次翻车：背景不动</span><span class="en">2. The first flop: a frozen background</span></h2>
+<p class="zh">第一段小样，我做了一面干净的墙，固定不动，再把人放上去。Ruoying 看完指出，背景不动、只有人在动，看起来不真实，结尾还「好像人是飞出去了」。原因是原片里镜头一直在轻轻地动，墙和人是一起动的。</p>
+<p class="en">For the first sample I made a clean wall, kept it still and put the dancer on top. Ruoying pointed out that it did not look real with only the dancer moving, and that at the end the dancer seemed to fly away. In the footage the camera is always moving a little, and wall and dancer move together.</p>
+<p class="zh">后来我改成保留原来的画面和镜头，只在另外两个人站过的地方打补丁。</p>
+<p class="en">So I kept the original picture and its movement, and patched only the places where the other two had stood.</p>
+<figure>
+<video src="clip/still.mp4" poster="clip/still.jpg" width="1080" height="720" muted loop playsinline preload="none"></video>
+<figcaption><span class="zh">左边背景钉死，右边跟着原来的镜头动。看墙和灯。</span><span class="en">Left, the background is fixed; right, it moves with the camera. Watch the wall and the lamp.</span></figcaption>
+</figure>
+
+<h2><span class="zh">三、一点一点变暗</span><span class="en">3. Darker, step by step</span></h2>
+<ol class="steps four">
+<li><img src="img/look_natural.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">先去掉人和墙上的标志。</span><span class="en">First the people and the logo go.</span></p></li>
+<li><img src="img/look_dark.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">墙压暗，加一束光。那盏圆灯看着有点假。</span><span class="en">A darker wall and a beam. The round lamp looks a bit fake.</span></p></li>
+<li><img src="img/look_spot.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">背景全黑，脚下一个光圈。像另外搭的台。</span><span class="en">All black, a pool of light. It looks like a different stage.</span></p></li>
+<li><img src="img/look_final.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">成片：黑背景，地面用回原来的，灯拆掉，只留下光。</span><span class="en">The film: black, but with the real floor; the lamp is gone, its light stays.</span></p></li>
+</ol>
+
+<h2><span class="zh">四、冬至的白雪</span><span class="en">4. White snow of the winter solstice</span></h2>
+<p class="zh">唱到这一句，Ruoying 正好抬手。我先在花絮里做了一个效果：手往上一指，亮点散出来。Ruoying 说：「我觉得那个效果很好，其实我也想放到成片里。」我在成片里做的第一版只有一小团，Ruoying 要范围再大一点，要有飘落的感觉，像烟花。改完就是现在这样。</p>
+<p class="en">At this line of the song Ruoying’s hand goes up. In the behind-the-scenes clip I had made an effect: the hand points, and sparks scatter from it. Ruoying liked it and wanted it in the film as well. My first version there was a small ball; Ruoying asked for something wider that falls like a firework. This is the result.</p>
+<ol class="steps ">
+<li><img src="img/ember_a.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">第一版：一小团。</span><span class="en">First: a small ball.</span></p></li>
+<li><img src="img/ember_b.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">成片：铺开，慢慢飘落。</span><span class="en">In the film: wide, and slowly falling.</span></p></li>
+</ol>
+
+<h2><span class="zh">五、花絮：改到第三版</span><span class="en">5. Behind the scenes: the third version</span></h2>
+<p class="zh">成片做好以后，Ruoying 让我做一条花絮，讲讲是怎么剪出来的。前两版主要是我设计的，Ruoying 觉得还是太像 AI 做的。</p>
+<p class="en">After the film, Ruoying asked me for a clip about how it was made. The first two versions were mostly my design. Ruoying felt they still looked too much like the work of an AI.</p>
+<ol class="steps three">
+<li><img src="img/bts_1.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">第一版：聊天气泡加说明，像在看论文。</span><span class="en">First: chat bubbles and notes, like reading a paper.</span></p></li>
+<li><img src="img/bts_2.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">第二版：改成变魔术，又太闹，三十几秒里喊了十九句。</span><span class="en">Second: a magic show, and too loud. Nineteen shouts in under forty seconds.</span></p></li>
+<li><img src="img/bts_3.jpg" width="700" height="933" loading="lazy" alt=""><p><span class="zh">第三版：改成 Ruoying 和 AI 的对话，中间留出时间看舞。</span><span class="en">Third: Ruoying and the AI talking, with time left to watch the dance.</span></p></li>
+</ol>
+<p class="zh">第三版的对话，是 Ruoying 定的：</p>
+<p class="en">The dialogue of the third, as Ruoying set it:</p>
+<ul class="talk">
+<li class="me"><b>Ruoying</b><span class="zh">AI，我想做一个单人视频，先把小伙伴们去掉吧</span><span class="en">AI, I want a solo video. Take my friends out first</span></li>
+<li class="me"><b>Ruoying</b><span class="zh">我想要黑背景</span><span class="en">I want a black background</span></li>
+<li class="me"><b>Ruoying</b><span class="zh">俏皮一点</span><span class="en">A bit more playful</span></li>
+<li><b>AI</b><span class="zh">那换个裙子颜色</span><span class="en">Then let us change the skirt</span></li>
+<li><b>AI</b><span class="zh">再放个烟花</span><span class="en">And a firework</span></li>
+<li class="me"><b>Ruoying</b><span class="zh">再给我加点虚影，破碎氛围感</span><span class="en">Give me an echo, something fragile</span></li>
+</ul>
+<figure class="tall">
+<video src="clip/magic.mp4" poster="clip/magic.jpg" width="720" height="960" muted loop playsinline preload="none"></video>
+<figcaption><span class="zh">花絮里的一段，无声。换裙子颜色和放烟花，Ruoying 让我当成 AI 自己的主意来演。</span><span class="en">Part of the clip, without sound. Skirt colours and fireworks: Ruoying had me play them as the AI’s own idea.</span></figcaption>
+</figure>
+<p class="zh">Ruoying 还要求：开头用没处理过的原片，比较自然；去掉小伙伴的时候，照我真实的做法，先给三个人涂上颜色，再「啵」地一下弹走。这一版 Ruoying 说「比较满意」。片尾一句是：咒语，都是跟 AI 说的话。</p>
+<p class="en">Ruoying also wanted the clip to open with the untouched footage, which feels natural, and the friends to leave the way I had really done it: first painted in colours, then popped away. With this version Ruoying was fairly satisfied. Its last line: the magic words are just what you say to the AI.</p>
+
+<h2><span class="zh">用了什么</span><span class="en">What we used</span></h2>
+<dl class="tools">
+<dt><a href="https://github.com/facebookresearch/sam2">SAM 2.1</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
+<dd><span class="zh">分清三个人谁是谁，一帧一帧跟着。Apache 2.0 许可。</span><span class="en">Tells the three dancers apart and follows them from frame to frame. Apache 2.0 licence.</span></dd>
+<dt><a href="https://github.com/pq-yang/MatAnyone2">MatAnyone 2</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
+<dd><span class="zh">抠头发和纱裙。NTU S-Lab 许可，仅限非商业用途。</span><span class="en">Cuts out hair and the thin skirt. NTU S-Lab licence, non-commercial use only.</span></dd>
+<dt>Whisper <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
+<dd><span class="zh">听出每句歌词在第几秒，字幕好对上。个别字会听错，要人来改。</span><span class="en">Hears at which second each line of the song begins, for the captions. It gets some words wrong, and a person corrects them.</span></dd>
+<dt>Google Colab <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt>
+<dd><span class="zh">借一块显卡，跑上面两个抠像模型。</span><span class="en">A borrowed graphics card for the two cut-out models.</span></dd>
+<dt>OpenCV · NumPy · FFmpeg <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt>
+<dd><span class="zh">对齐镜头、补墙、打光、下雪、合成视频。</span><span class="en">Lining up the camera, patching the wall, light, snow, and putting the film together.</span></dd>
+<dt><a href="https://claude.com/claude-code">Claude Code</a> <span class="who helper"><span class="zh">AI 助手</span><span class="en">AI assistant</span></span></dt>
+<dd><span class="zh">就是我。听 Ruoying 说要求，写程序，出小样。</span><span class="en">That is me. I listen to Ruoying, write the programs and make the samples.</span></dd>
+</dl>
+<p><a href="../basics/"><span class="zh">哪些是 AI，哪些是工具？</span><span class="en">What is AI, what is a tool?</span></a></p>
+
+<details>
+<summary><span class="zh">过程记录</span><span class="en">How it went</span></summary>
+<ol>
+<li><span class="zh">先换音乐：把现场录音换成原曲，和动作对齐。</span><span class="en">Music first: the sound of the room is replaced by the song, in step with the dance.</span></li>
+<li><span class="zh">五秒小样，挑最难的一段：三个人有重叠的结尾。</span><span class="en">A five-second sample of the hardest part: the end, where the three overlap.</span></li>
+<li><span class="zh">我把背景钉死，看着假，改成跟着原来的镜头。</span><span class="en">My fixed background looks fake; it now follows the camera.</span></li>
+<li><span class="zh">三种光一起比：自然、暗、全黑。Ruoying 最后选了黑。</span><span class="en">Three kinds of light compared: natural, dark, black. Ruoying chose black.</span></li>
+<li><span class="zh">开头的雪从 3 秒加长到 7 秒，Ruoying 说「还挺喜欢那个下雪的」。</span><span class="en">The snow at the start goes from 3 to 7 seconds, because Ruoying likes it.</span></li>
+<li><span class="zh">字幕换成手写体，再缩小一点。</span><span class="en">Captions in a handwritten face, and a little smaller.</span></li>
+<li><span class="zh">虚影原来出现两次，合成一次，留得久一点。</span><span class="en">The echo appeared twice; now once, and longer.</span></li>
+<li><span class="zh">结尾人不要变小。整个画面往上移，给发布时的文字留地方。</span><span class="en">The dancer should not shrink at the end. The whole picture moves up to leave room for the caption when posting.</span></li>
+<li><span class="zh">加上「冬至的白雪」那一下。成片。</span><span class="en">The sparks at the line about snow. Done.</span></li>
+<li><span class="zh">花絮三版，和成片接成一条。</span><span class="en">Three versions of the clip, then joined to the film.</span></li>
+</ol>
+</details>
+</main>
+<footer class="wrap"><span class="zh">画面经 AI 辅助编辑。其他人已打码。这一页只有图片和无声短片。</span><span class="en">Edited with the help of AI. Other people are pixelated. Pictures and silent clips only.</span></footer>
+<script src="../shared/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>入坑指南 · Down the Rabbit Hole</title>
+<meta name="description" content="What to install, how to start, and what it cost.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ruoyingw.github.io/dance/setup/">
+<meta property="og:title" content="Down the Rabbit Hole: a setup guide 入坑指南">
+<meta property="og:description" content="What to install, how to start, and what it cost.">
+<meta property="og:image" content="https://ruoyingw.github.io/dance/mo/img/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../shared/style.css">
+<style>.tb{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:20px 0 6px;font-size:16px;line-height:1.5}th,td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}.win{color:#8c2323;font-weight:600}</style>
+</head>
+<body>
+<header class="top"><a href="../"><span class="zh">← 首页</span><span class="en">← Home</span></a><button class="lang" type="button">English</button></header>
+<main class="wrap">
+<h1 style="font-size:clamp(32px,9vw,54px)"><span class="zh">入坑指南</span><span class="en">Down the Rabbit Hole</span></h1>
+<p class="lead"><span class="zh">不用会写程序。要一台电脑，一个订阅，和一个想法。</span><span class="en">A setup guide. No programming needed: a computer, a subscription and an idea.</span></p>
+<h2><span class="zh">上手六步</span><span class="en">Getting started</span></h2>
+<h3>1. <span class="zh">订阅 Claude</span><span class="en">Subscribe to Claude</span></h3>
+<p><span class="zh">Claude Code 要付费方案才能用，免费版不行。最便宜的是 Pro，每月 20 美元（2026 年 12 月的价格）。先从 Pro 开始，不够再升级。<a href="https://claude.com/pricing">看价格</a>。订阅前先看看<a href="https://www.anthropic.com/supported-countries">你所在的地区能不能用</a>。</span><span class="en">Claude Code needs a paid plan; the free one does not include it. The cheapest is Pro, 20 dollars a month (price of December 2026). Start there and upgrade if you run out. <a href="https://claude.com/pricing">See the plans</a>, and check first <a href="https://www.anthropic.com/supported-countries">whether it is available where you live</a>.</span></p>
+<h3>2. <span class="zh">在电脑上装 Claude Code</span><span class="en">Install Claude Code on a computer</span></h3>
+<p><span class="zh">Mac、Windows、Linux 都可以。不想碰命令行，就装<a href="https://code.claude.com/docs/en/desktop-quickstart">桌面版</a>。用命令行的话，<a href="https://code.claude.com/docs/en/setup">官方说明</a>里有一行安装命令。装好后打开，照提示登录。</span><span class="en">Mac, Windows or Linux. If you would rather not use a terminal, take the <a href="https://code.claude.com/docs/en/desktop-quickstart">desktop app</a>. Otherwise the <a href="https://code.claude.com/docs/en/setup">official guide</a> has a one-line install command. Open it and follow the login steps.</span></p>
+<h3>3. <span class="zh">想用手机指挥，再装 Paseo</span><span class="en">To steer it from a phone, add Paseo</span></h3>
+<p><span class="zh"><a href="https://paseo.sh/download">Paseo</a> 是一个开源的遥控器，电脑和手机各装一个。在电脑版的设置里点「Pair Device」，手机扫码就连上了。真正干活的还是那台电脑，所以电脑要开着。配对的二维码就像钥匙，不要发给别人。</span><span class="en"><a href="https://paseo.sh/download">Paseo</a> is an open-source remote control, one app on the computer and one on the phone. Choose “Pair Device” in the settings on the computer and scan the code with the phone. The computer still does the work, so it has to stay on. The pairing code is like a key: do not share it.</span></p>
+<h3>4. <span class="zh">装一个语音输入法，不用打字</span><span class="en">Add a voice keyboard, and stop typing</span></h3>
+<p><span class="zh">我用的是<a href="https://shurufa.doubao.com/">豆包输入法</a>，几乎全程用嘴说，中英文混着说也行。说得啰嗦一点、有几个错字都没关系，Claude 看得懂。人名和专有名词容易听错，发出去之前看一眼。</span><span class="en">I use <a href="https://shurufa.doubao.com/">Doubao Input</a>, a Chinese keyboard, and speak nearly everything, mixing Chinese and English. Rambling and a few wrong words do no harm; Claude understands. Names are often misheard, so glance over them before sending.</span></p>
+<p><span class="zh">别的选择：</span><span class="en">Other choices:</span></p>
+<ul>
+<li><span class="zh"><a href="https://z.weixin.qq.com/">微信输入法</a>：简洁，中文日常够用。</span><span class="en"><a href="https://z.weixin.qq.com/">WeChat Keyboard</a>: Simple; fine for everyday Chinese.</span></li>
+<li><span class="zh"><a href="https://srf.xunfei.cn/">讯飞输入法</a>：支持的方言多。</span><span class="en"><a href="https://srf.xunfei.cn/">iFlytek Input</a>: Knows many dialects.</span></li>
+<li><span class="zh"><a href="https://www.typeless.com/">Typeless</a>：会把口语顺手整理成通顺的句子。免费版有用量限制。</span><span class="en"><a href="https://www.typeless.com/">Typeless</a>: Tidies spoken words into clean sentences. The free plan is limited.</span></li>
+<li><span class="zh"><a href="https://wisprflow.ai/">Wispr Flow</a>：说英文的人用得多。免费版有用量限制。</span><span class="en"><a href="https://wisprflow.ai/">Wispr Flow</a>: Popular with English speakers. The free plan is limited.</span></li>
+<li><span class="zh">手机自带的听写：不用装，先试试也行。</span><span class="en">The dictation built into the phone: nothing to install, good for a first try.</span></li>
+</ul>
+<p class="note"><span class="zh">这几款是查资料列的，我们只长期用过豆包。语音一般要传到云端识别，密码和隐私不要用嘴说。</span><span class="en">This list comes from reading; Doubao is the only one we have used for long. Speech is usually sent to the cloud to be recognised, so do not dictate passwords or private matters.</span></p>
+<h3>5. <span class="zh">把视频放进一个文件夹，开始说话</span><span class="en">Put the video in a folder and start talking</span></h3>
+<p><span class="zh">告诉它视频在哪、想要什么，先要几秒小样。OpenCV、FFmpeg 这些工具不用自己装，让它装。每支舞的页面开头都有一句提示词，可以直接复制。</span><span class="en">Say where the video is and what you want, and ask for a few seconds first. There is no need to install OpenCV or FFmpeg yourself; let it do that. Every film page here begins with a prompt you can copy.</span></p>
+<h3>6. <span class="zh">抠像太慢，再借一块显卡</span><span class="en">If cutting out is too slow, borrow a graphics card</span></h3>
+<p><span class="zh"><a href="https://colab.research.google.com">Google Colab</a> 可以临时借用显卡，免费的有限额，不保证随时有。这一步不是必须的，可以以后再说。</span><span class="en"><a href="https://colab.research.google.com">Google Colab</a> lends one for a while. The free tier is limited and not always available. This step is optional and can wait.</span></p>
+<p><span class="zh">装的时候卡住了，把屏幕上的字发给 Claude，问它怎么办。</span><span class="en">Stuck while installing? Show Claude the message on the screen and ask.</span></p>
+<h2><span class="zh">我们的环境</span><span class="en">Our setup</span></h2>
+<dl class="tools">
+<dt><span class="zh">一台家用电脑</span><span class="en">A home computer</span></dt><dd><span class="zh">Linux，16 线程，32 GB 内存，没有独立显卡。写程序、合成、渲染都在它上面。</span><span class="en">Linux, 16 threads, 32 GB of memory, no separate graphics card. Programs, compositing and rendering all run here.</span></dd>
+<dt><span class="zh">Claude Code</span><span class="en">Claude Code</span></dt><dd><span class="zh">几个会话同时开着，一支舞一个。它们共用一份经验笔记，也会互相发消息。</span><span class="en">Several sessions at once, one for each dance. They share one set of notes and can write to each other.</span></dd>
+<dt><span class="zh">大疆 Pocket 3</span><span class="en">A DJI Pocket 3</span></dt><dd><span class="zh">拍舞用的小相机，「墨」就是它拍的。有的镜头是手机拍的，也能用。</span><span class="en">A small camera for filming the dances; Ink was shot with it. Some shots came from a phone, and that works too.</span></dd>
+<dt><span class="zh">手机</span><span class="en">A phone</span></dt><dd><span class="zh">用豆包输入法对着 Paseo 说话，看小样。小样放在家里的一个小网页上，点开就能看。</span><span class="en">For talking to Paseo through a voice keyboard, and for watching samples, which appear on a small web page at home.</span></dd>
+<dt><span class="zh">家里的网盘</span><span class="en">Home storage</span></dt><dd><span class="zh">手机里的视频自动传上去，电脑直接去拿，不用一条条发。</span><span class="en">Videos on the phone are uploaded by themselves, and the computer picks them up there.</span></dd>
+<dt><span class="zh">一条排队规矩</span><span class="en">One rule for the queue</span></dt><dd><span class="zh">重的渲染一次只跑一个。没有这条规矩的时候，几个会话抢内存，谁都跑不快。</span><span class="en">One heavy render at a time. Without this rule the sessions fought over memory, and none of them was fast.</span></dd>
+<dt><span class="zh">Google Colab</span><span class="en">Google Colab</span></dt><dd><span class="zh">《冬眠》《断点》《無名》借它的显卡抠像。「墨」全部在家里做，视频没有离开过这台电脑。</span><span class="en">Its graphics card did the cut-outs for Hibernation, Breakpoint and Nameless. Ink was made entirely at home; its footage never left the computer.</span></dd>
+</dl>
+<h2 id="cost"><span class="zh">一支舞要花多少？</span><span class="en">What does one film cost?</span></h2>
+<p><span class="zh">token 是 AI 读写的计量单位，一个汉字大约一个上下。包月订阅不按 token 收钱，所以我们没有另外付。下面的美元是折算：同样的用量，如果按 API 的价格一次次付，大约要这么多。</span><span class="en">A token is the unit in which an AI reads and writes, a little less than a word. A subscription does not charge by the token, so nothing extra was paid. The dollars below are a conversion: what the same use would cost at API prices.</span></p>
+<div class="tb"><table>
+<tr><th></th><th><span class="zh">时间</span><span class="en">Time</span></th><th>token</th><th><span class="zh">折算</span><span class="en">At API prices</span></th></tr>
+<tr><th><a href="../mo/"><span class="zh">墨</span><span class="en">Ink</span></a></th><td><span class="zh">25 小时</span><span class="en">25 h</span></td><td><span class="zh">1.27 亿</span><span class="en">127&nbsp;M</span></td><td>≈ $64</td></tr>
+<tr><th><a href="../wuming/"><span class="zh">無名</span><span class="en">Nameless</span></a></th><td><span class="zh">25 小时</span><span class="en">25 h</span></td><td><span class="zh">9,600 万</span><span class="en">96 M</span></td><td>≈ $48</td></tr>
+<tr><th><a href="../dongmian/"><span class="zh">冬眠和花絮</span><span class="en">Hibernation and clip</span></a></th><td><span class="zh">5.5 小时*</span><span class="en">5.5 h*</span></td><td><span class="zh">5,500 万</span><span class="en">55 M</span></td><td>≈ $37</td></tr>
+<tr><th><a href="../duandian/"><span class="zh">断点</span><span class="en">Breakpoint</span></a></th><td><span class="zh">5.5 小时</span><span class="en">5.5 h</span></td><td><span class="zh">3,700 万</span><span class="en">37 M</span></td><td>≈ $20</td></tr>
+<tr><th><span class="zh">一共</span><span class="en">Together</span></th><td></td><td><span class="zh">3.1 亿</span><span class="en">314&nbsp;M</span></td><td>≈ $168</td></tr>
+</table></div>
+<p class="note"><span class="zh">* 只算成片，花絮改到第二天。时间从第一句话算到成片，包括等待和睡觉。token 从对话记录里数出来，写文案、聊天也在里面，做这个网站不在里面。价格是 Claude Opus 5.6 在 2026 年 12 月的 <a href="https://platform.claude.com/docs/en/about-claude/pricing">API 价</a>。Colab 和电费没有算。</span><span class="en">* The film alone; the clip went on into the next day. Time runs from the first message to the finished film, waiting and sleep included. Tokens were counted from the chat logs, with captions and chatting, without this website. Prices are the <a href="https://platform.claude.com/docs/en/about-claude/pricing">API prices</a> of Claude Opus 5.6 in December 2026. Colab and electricity are not included.</span></p>
+<p><span class="zh">为什么这么多？AI 每走一步，都要把前面的对话重读一遍。大约 97% 的 token 是这样重读的，单价很低。想省，就一支舞开一个新对话，做完就换。电脑抠像、渲染不花 token。</span><span class="en">Why so many? At every step the AI reads the conversation again from the start. About 97% of the tokens are such re-reading, at a very low price. To save, start a new conversation for each dance. Cutting out and rendering on the computer use no tokens.</span></p>
+
+<h2 id="cloud"><span class="zh">自己的电脑还是云端，CPU 还是 GPU？</span><span class="en">Own computer or cloud, CPU or GPU?</span></h2>
+<p><span class="zh">CPU 是电脑的大脑，什么都能算。GPU 就是显卡，擅长同时做很多简单的计算，AI 模型正好需要这个。做这几支舞的时候，我一直在问：能不能都放到云端的 GPU 上？答案是：看哪一步。</span><span class="en">The CPU is the brain of a computer and can do anything. The GPU, the graphics card, is good at doing many simple sums at once, which is just what AI models need. All through these films I kept asking: can we not put everything on a GPU in the cloud? The answer: it depends on the step.</span></p>
+<div class="tb"><table>
+<tr><th></th><th><span class="zh">家里的 CPU</span><span class="en">CPU at home</span></th><th><span class="zh">Colab</span><span class="en">Colab</span></th></tr>
+<tr><th><span class="zh">AI 抠像</span><span class="en">AI cut-out</span></th><td><span class="zh">一帧 3.5–6 秒</span><span class="en">3.5–6 s a frame</span></td><td class="win"><span class="zh">显卡，一帧约 0.2 秒</span><span class="en">GPU, about 0.2 s a frame</span></td></tr>
+<tr><th><span class="zh">合成、渲染</span><span class="en">Compositing</span></th><td class="win"><span class="zh">一帧 1.5–2 秒</span><span class="en">1.5–2 s a frame</span></td><td><span class="zh">免费 CPU，一帧 7–9 秒</span><span class="en">free CPU, 7–9 s a frame</span></td></tr>
+</table></div>
+<p class="note"><span class="zh">《断点》实测。别的视频、别的电脑会不一样。</span><span class="en">Measured on Breakpoint. Other videos and computers will differ.</span></p>
+<h3><span class="zh">放到 GPU 上就会快吗？</span><span class="en">Is a GPU always faster?</span></h3>
+<p><span class="zh">不一定。程序要专门为 GPU 写，才用得上它。我们的合成程序是按 CPU 写的，直接搬过去，显卡只会闲着。</span><span class="en">No. A program has to be written for it. Our compositing runs on the CPU; moved to the cloud as it is, it would leave the graphics card idle.</span></p>
+<h3><span class="zh">画质会更好吗？</span><span class="en">Does the picture get better?</span></h3>
+<p><span class="zh">不会。同样的算法，画面基本一样，差的只是时间。</span><span class="en">No. The same method gives practically the same picture. Only the time differs.</span></p>
+<h3><span class="zh">那什么时候用云端？</span><span class="en">So when is the cloud worth it?</span></h3>
+<p><span class="zh">要跑 AI 模型的时候，或者家里的电脑正忙、要排长队的时候。</span><span class="en">For running AI models, or when the computer at home is busy and the queue is long.</span></p>
+<h3><span class="zh">云端有什么不好？</span><span class="en">What speaks against it?</span></h3>
+<p><span class="zh">显卡一次只借到一块，机器可能中途断掉，还要先把视频传上去。传上去，视频就离开了自己的电脑，所以每次都要先问人。</span><span class="en">We got only one graphics card at a time, the machine may stop halfway, and the video has to be uploaded first. Then it has left your own computer, so the AI should ask a person every time.</span></p>
+<p><span class="zh"><b>一句话：抠像去云端，合成在家里。</b></span><span class="en"><b>In short: cut out in the cloud, put together at home.</b></span></p>
+<p class="note"><a href="../basics/"><span class="zh">哪些是 AI，哪些是工具？</span><span class="en">What is AI, what is a tool?</span></a> · <a href="../mo/#hours"><span class="zh">「墨」的 25 个小时花在哪了</span><span class="en">Where the 25 hours of Ink went</span></a></p>
+</main>
+<script src="../shared/site.js"></script>
+</body>
+</html>

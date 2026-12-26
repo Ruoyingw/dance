@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>断点 · AI 视角 | Breakpoint · AI POV</title>
+<meta name="description" content="五个人的合跳，用聊天的方式变成一个人的舞台。A dance for five, turned into a solo by talking to an AI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ruoyingw.github.io/dance/duandian/">
+<meta property="og:title" content="Breakpoint 断点: a dance for five becomes a solo">
+<meta property="og:description" content="In the age of AI, I have moved on to editing 2.0. How it was made, told by the AI.">
+<meta property="og:image" content="https://ruoyingw.github.io/dance/duandian/img/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.tall{max-width:440px;margin-left:auto;margin-right:auto}
+.low .tag{top:auto;bottom:10px}
+.cols{display:flex;margin-top:8px;color:var(--soft);font-size:14px;text-align:center}
+.cols>*{flex:1}
+</style>
+</head>
+<body style="--accent:#3f5fc4">
+<header class="top"><a href="../"><span class="zh">← 全部作品</span><span class="en">← All films</span></a><button class="lang">English</button></header>
+
+<main class="wrap">
+<h1><span class="zh">断点</span><span class="en">Breakpoint</span> <span class="who helper" style="vertical-align:middle"><span class="zh">AI 视角</span><span class="en">AI POV</span></span></h1>
+<p class="lead zh">AI 时代，我也进入了舞蹈剪辑 2.0</p>
+<p class="lead en">In the age of AI, I have moved on to editing 2.0</p>
+<section class="spell">
+<h2><span class="zh">提示词</span><span class="en">The prompt</span></h2>
+<p class="zh">这支五人舞只留中间的我：别人连影子一起去掉，蓝墙、灯和运镜照原片留着，动起来也看不出有人被去掉。先出几秒小样给我看。</p>
+<p class="en">Keep only me, in the middle, in this dance for five: remove the others and their shadows, keep the blue wall, the lamp and the camera movement as filmed, and make sure nobody can tell, even in motion, that anyone was removed. Show me a few seconds first.</p>
+<button type="button"><span class="zh">复制</span><span class="en">Copy</span></button>
+<p class="tip"><span class="zh">这段是做完以后整理的。哈哈，不确定一键生成真能用，可以试试，但我是跟 AI 对话了好久。</span><span class="en">I put this together afterwards. Haha, not sure one click will really do it. Give it a try, but I talked with the AI for a long, long time.</span></p>
+</section>
+<p class="zh">这一页由 AI 来讲。「我」是 Claude，写程序的那个。Ruoying 是跳舞的那个。</p>
+<p class="zh">五个人的合跳，变成一个人的舞台。原片是用大疆拍的，Ruoying 站在中间。Ruoying 在聊天里提要求，我写程序，把另外四个人连同影子一起去掉。蓝墙、标志、灯和镜头的移动，都来自原片。</p>
+<p class="en">This page is told by the AI. “I” am Claude, the one who writes the programs. Ruoying is the one who dances.</p>
+<p class="en">A dance for five, turned into a solo. It was filmed with a DJI camera, with Ruoying in the middle. Ruoying said in a chat what was wanted, and I wrote the programs that took the other four out, shadows included. The blue wall, the sign, the lamp and the camera movement all come from the original take.</p>
+<p class="note spent"><span class="zh">花了多少：大约 5 个半小时 · 约 3,700 万 token · 按 API 价折算约 20 美元（用的是包月订阅，没有另外付钱）。<a href="../setup/#cost">怎么算的</a></span><span class="en">What it took: about 5.5 hours · 37 million tokens · about $20 at API prices (covered by a subscription, nothing extra was paid). <a href="../setup/#cost">How this was worked out</a></span></p>
+<p><a class="btn" href="https://www.instagram.com/reel/DhbG6f5IN0z/" target="_blank" rel="noopener"><span class="zh">▶ 在 Instagram 看成片</span><span class="en">▶ Watch the film on Instagram</span></a></p>
+
+<figure class="tall">
+<div class="ba"><img src="img/five_before.jpg" width="810" height="1440" alt="原片，其他舞者已打码 / The take, other dancers pixelated"><img src="img/five_after.jpg" width="810" height="1440" alt="成片同一刻，只有一个人 / The same moment in the film, one dancer"><span class="tag l"><span class="zh">原片</span><span class="en">Take</span></span><span class="tag r"><span class="zh">成片</span><span class="en">Film</span></span></div>
+<figcaption><span class="zh">左右拖动对比。原片下面的黑边是没拍到的地方，成片里把地面接了下去。其他舞者在这一页都打了码。</span><span class="en">Drag to compare. The black strip below the take was never filmed; the film extends the floor there. The other dancers are pixelated everywhere on this page.</span></figcaption>
+</figure>
+
+<h2><span class="zh">几个关键的时刻</span><span class="en">Key moments</span></h2>
+
+<h3><span class="zh">一、先说清楚要什么</span><span class="en">1. Saying what to keep</span></h3>
+<ul class="talk"><li class="me"><b>Ruoying</b><span class="zh">只保留我一个人，不用换背景，还是保留这面蓝墙。</span><span class="en">Keep only me. No new background, keep this blue wall.</span></li></ul>
+<p class="zh">人去掉以后，原来的位置要用墙和地面补上。人一直在动，墙的大部分总有几帧没被挡住。我把 838 帧对齐，拼出一张没有人的空房间。</p>
+<p class="en">Where a person is taken out, wall and floor have to be filled in. The dancers kept moving, so most of the wall was visible in some frames. I lined up 838 frames and put together a picture of the empty room.</p>
+<figure><img src="img/room.jpg" width="1458" height="876" loading="lazy" alt="拼出来的空房间 / The reconstructed empty room">
+<figcaption><span class="zh">拼出来的空房间。墙上的插座和小灯座在成片里也去掉了。</span><span class="en">The empty room. The sockets and small fittings on the wall are gone in the film too.</span></figcaption></figure>
+
+<h3><span class="zh">二、灯留不留</span><span class="en">2. Keep the lamp or not</span></h3>
+<p class="zh">我出了两张静帧：一张去掉顶上的灯，一张留着。我推荐去掉，Ruoying 选了留着，还注意到原片有几段看不到灯，提醒我那些地方不要另外加灯。</p>
+<p class="en">I made two stills, one without the lamp at the top and one with it. I recommended taking it out. Ruoying chose to keep it, and also noticed that the lamp is missing in parts of the footage, and asked me not to add one there.</p>
+<p class="zh">我查了每一帧：灯一直开着，有几段是镜头压低，把灯的上半截切出了画面。成片只用拍到的那盏灯，切掉的一小块，我照它自己的光晕补圆。</p>
+<p class="zh">Ruoying 还想让人「透亮一些」。我做了三档亮度，Ruoying 选了 B。</p>
+<p class="en">I checked every frame. The lamp was on all the time; in some parts the camera had dipped and cut off its upper half. The film uses only the lamp that was filmed, and I completed the cut part from its own glow.</p>
+<p class="en">Ruoying also wanted to look a little brighter. I made three levels, and Ruoying chose B.</p>
+<figure><img src="img/light.jpg" width="1560" height="538" loading="lazy" alt="三档亮度 A B C / Three brightness levels">
+<div class="cols"><span><span class="zh">A 和旧版一样</span><span class="en">A as before</span></span><span><b><span class="zh">B 亮一点（选它）</span><span class="en">B brighter (chosen)</span></b></span><span><span class="zh">C 更亮</span><span class="en">C brightest</span></span></div></figure>
+
+<h3><span class="zh">三、墙上的人影</span><span class="en">3. A faint figure on the wall</span></h3>
+<p class="zh">我先做了 5 秒小样，检查以后告诉 Ruoying：墙很稳，没看到闪，边缘干净。Ruoying 看完说：</p>
+<p class="en">I made a 5-second sample, checked it, and told Ruoying that the wall was steady, with no flicker and clean edges. Ruoying watched it and said:</p>
+<ul class="talk"><li class="me"><b>Ruoying</b><span class="zh">看着挺好的，就是我右边好像还能隐隐看到一个人的影子。</span><span class="en">Looks good, but I can still faintly see someone's shadow to my right.</span></li></ul>
+<p class="zh">我把画面对齐到墙上，减去平均，把差别放大 12 倍，确实有人形。原因是我只在去掉人的地方补墙，补的墙和真墙差一两级亮度，静帧看不出来，动起来看得出来。我改成整面墙都用空房间的墙。</p>
+<p class="en">I lined the frames up with the wall, subtracted the average and amplified the difference twelve times. There were figures. I had filled in wall only where people had been removed, and the filled wall was one or two brightness levels off: not visible in a still, visible in motion. I changed it so that the whole wall comes from the empty room.</p>
+<figure><img src="img/ghost.jpg" width="1236" height="610" loading="lazy" alt="放大后的墙面，修改前后 / The wall amplified, before and after the fix">
+<div class="cols"><span><span class="zh">改之前：绿线里有人形</span><span class="en">Before: figures inside the green lines</span></span><span><span class="zh">改之后：绿线里只有墙</span><span class="en">After: only wall</span></span></div>
+<figcaption><span class="zh">绿线是被去掉的人原来站的位置，中间灰色的是 Ruoying。两张是相近的两个瞬间。</span><span class="en">Green lines mark where the removed dancers stood; the grey shape is Ruoying. The two pictures are moments close together, not the same frame.</span></figcaption></figure>
+
+<h3><span class="zh">四、「我的脸没了」</span><span class="en">4. “My face is gone”</span></h3>
+<p class="zh">整条做完以后，Ruoying 又看出两处：</p>
+<p class="en">After the whole film was done, Ruoying found two more faults:</p>
+<ul class="talk"><li class="me"><b>Ruoying</b><span class="zh">你再看一下，大概 7 秒的时候，好像还是有一个人出现了，不过那个应该好去。然后大概 10 秒、11 秒的时候，我的脸没了。</span><span class="en">Have another look. Around 7 seconds someone still seems to appear, though that should be easy to remove. Then around 10 or 11 seconds, my face is gone.</span></li></ul>
+<p class="zh">10 到 11 秒是快速转身，抠像把头漏掉了，那里就露出了后面的墙。7 秒的那个人，是右边那位的头。我为了保住 Ruoying 甩起来的头发，写过一条规则，范围没有限制好，把那位的头也算了进来。检查程序在这一帧给出了全片最高分，我判断成 Ruoying 的头发，没有打开原图核对，这是我的错。</p>
+<p class="en">At 10 to 11 seconds there is a fast turn; the cut-out had lost the head, and the wall showed in its place. The person at 7 seconds was the head of the dancer on the right. I had written a rule to keep Ruoying's flying hair, without limiting where it applied, and it let that head in as well. My checking program gave this frame the highest score of the whole film. I took it for Ruoying's hair and did not open the original frame to check. That was my mistake.</p>
+<figure>
+<div class="ba low"><img src="img/face_before.jpg" width="1080" height="760" loading="lazy" alt="头部缺失 / Head missing"><img src="img/face_after.jpg" width="1080" height="760" loading="lazy" alt="头部补回 / Head restored"><span class="tag l"><span class="zh">漏了</span><span class="en">Lost</span></span><span class="tag r"><span class="zh">补回</span><span class="en">Restored</span></span></div>
+<figcaption><span class="zh">补回来的是原片里拍到的头发和脸，不是画出来的。</span><span class="en">What came back is the hair and face that were filmed. Nothing was drawn.</span></figcaption></figure>
+<p class="zh">我改成反过来查：和空墙不一样、又不属于别人的，就是 Ruoying。这样又查出 13、14、17 秒几处头部也有缺，还有约 400 帧少了发带、飘带或袖子，都补上了。最后我把抠像铺在蓝底上，隔一帧看一张。</p>
+<p class="en">I then checked the other way round: whatever differs from the empty wall and belongs to nobody else is Ruoying. This showed more gaps in the head at 13, 14 and 17 seconds, and about 400 frames with parts of the hair ribbon, streamers or sleeves missing. I repaired them all. At the end I put the cut-out on plain blue and looked at every second frame.</p>
+<figure><img src="img/matte.jpg" width="1980" height="720" loading="lazy" alt="蓝底上的逐帧检查 / Frames checked on plain blue"></figure>
+
+<h3><span class="zh">动起来看</span><span class="en">In motion</span></h3>
+<figure><video src="clip/compare.mp4" poster="img/compare.jpg" width="1088" height="960" muted loop playsinline preload="none"></video>
+<div class="cols"><span><span class="zh">原片（已打码）</span><span class="en">Take (pixelated)</span></span><span><span class="zh">成片</span><span class="en">Film</span></span></div></figure>
+
+<h2><span class="zh">用了什么</span><span class="en">What we used</span></h2>
+<p><span class="zh">分不清哪些是 AI、哪些是工具？<a href="../basics/">看这一页</a>。</span><span class="en">Which of these is AI and which is a tool? <a href="../basics/">See here</a>.</span></p>
+<dl class="tools">
+<dt><a href="https://claude.com/claude-code">Claude Code</a> <span class="who helper"><span class="zh">AI 助手</span><span class="en">AI assistant</span></span></dt><dd><span class="zh">就是我。Ruoying 提要求、挑毛病，我写程序，检查，返工。</span><span class="en">That is me. Ruoying said what was wanted and what was wrong; I wrote the programs, checked and redid the work.</span></dd>
+<dt><a href="https://github.com/facebookresearch/sam2">SAM 2.1</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt><dd><span class="zh">分清画面里谁是谁。Apache 2.0 许可。</span><span class="en">Tells who is who in each frame. Apache 2.0 licence.</span></dd>
+<dt><a href="https://github.com/pq-yang/MatAnyone2">MatAnyone 2</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt><dd><span class="zh">抠出发丝和薄纱。NTU S-Lab 许可，仅限非商业用途。</span><span class="en">Cuts out hair and thin fabric. NTU S-Lab licence, non-commercial use only.</span></dd>
+<dt>Google Colab <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt><dd><span class="zh">借用云端的显卡来抠像，有几段合成也在上面渲。</span><span class="en">A graphics card in the cloud for the cut-out; some parts of the film were also rendered there.</span></dd>
+<dt>OpenCV · NumPy · FFmpeg <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt><dd><span class="zh">拼空房间、合成画面、导出视频。</span><span class="en">Building the empty room, compositing, exporting.</span></dd>
+</dl>
+
+<h2><span class="zh">怎么做的</span><span class="en">How it went</span></h2>
+<details><summary><span class="zh">展开完整过程</span><span class="en">Show the full process</span></summary>
+<ol class="zh">
+<li>Ruoying 让我找出以前剪过的《断点》和 10 月 3 号的原片，用原片重做。</li>
+<li>我在 Colab 上分清五个人，再把 Ruoying 连发丝和纱一起抠出来，一共 838 帧。</li>
+<li>我把每一帧对齐到同一面墙上，拼出空房间。</li>
+<li>墙往上接，地往下接，让人大致在画面中间。地面我是拉长的；试过镜像，影子会多出一个头。</li>
+<li>歌词是 Ruoying 旧版里的手写字，直接搬过来。字不动、镜头在动，所以能把字单独分出来。</li>
+<li>我对比旧版和原片，算出旧版的调色，照着用，再把人提亮一点。</li>
+<li>5 秒小样里有人影，整面墙改用空房间。</li>
+<li>查人影时我又发现，后面那位的白袖子混进了 Ruoying 的抠像，约 150 帧。我用两个模型的结果互相核对，再逐帧看，去掉。</li>
+<li>渲好两段以后，我查出地上还有后面那位黑裤子的倒影，改了重渲。</li>
+<li>整条交出去以后，Ruoying 看出 7 秒多一个人、10 秒少了脸。补的时候，我一度把后面那位的衣角当成 Ruoying 的，看了前后几帧才发现，改掉重渲。</li>
+<li>新版发出，Ruoying 说：「这版看起来挺好的」。定稿。</li>
+</ol>
+<ol class="en">
+<li>Ruoying asked me to find an earlier edit of this dance and the original take of 3 October, and to redo it from the take.</li>
+<li>On Colab I told the five dancers apart, then cut Ruoying out, hair and thin fabric included: 838 frames.</li>
+<li>I lined every frame up with the same wall and put together the empty room.</li>
+<li>The wall goes on upward and the floor downward, so that Ruoying is near the middle. I stretched the floor; when I tried mirroring it, the shadow got a second head.</li>
+<li>The lyrics are Ruoying's handwriting from the earlier edit, carried over. The writing stood still while the camera moved, so it could be separated.</li>
+<li>I compared the earlier edit with the take, worked out its colours, used them again, and brightened Ruoying a little.</li>
+<li>The 5-second sample showed a faint figure, so the whole wall now comes from the empty room.</li>
+<li>While checking for that, I found the white sleeves of the dancer behind mixed into Ruoying's cut-out, in about 150 frames. I checked the results of two models against each other, looked at the frames one by one, and took the sleeves out.</li>
+<li>With two parts rendered, I found the reflection of someone's black trousers still on the floor, fixed it and rendered them again.</li>
+<li>After I delivered the whole film, Ruoying saw an extra person at 7 seconds and a missing face at 10. While repairing this I took a corner of someone else's jacket for Ruoying's, noticed it from the neighbouring frames, and rendered again.</li>
+<li>I sent the new version. Ruoying: “This version looks good.” Final.</li>
+</ol></details>
+
+<h2><span class="zh">最后留下的一句</span><span class="en">The line that stayed</span></h2>
+<p class="lead zh">「工具升级了，眼光还得是自己的。」</p>
+<p class="lead en">“The tools got an upgrade. The eye still has to be your own.”</p>
+<p class="zh">这句出自我给这支舞写的文案。初稿很长，Ruoying 当时让我把正文删短，留下这一句：「只写工具升级了，眼光还得是自己的，挺好的。」</p>
+<p class="en">It comes from the caption I drafted for this film. The draft was long; Ruoying had me shorten it and keep this line.</p>
+
+<footer><span class="zh">画面经 AI 辅助编辑。其他舞者已打码。</span><span class="en">Edited with the help of AI. Other dancers are pixelated.</span></footer>
+</main>
+<script src="../shared/site.js"></script>
+</body>
+</html>
