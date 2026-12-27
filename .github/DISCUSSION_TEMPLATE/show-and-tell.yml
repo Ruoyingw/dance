@@ -1,0 +1,47 @@
+title: "[软件 / Tool] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        用什么软件都可以，填一两格也可以。
+        **发出来，就默认 Ruoying 可能会把你的故事放到网站上。不想放，在下面写一句「不要放」就行。** 以后想改、想撤下来，随时在这里说。
+        Any tool is welcome, and it is fine to fill in only a few boxes.
+        **By posting, you agree that Ruoying may put your story on the site. If you do not want that, just write “please do not publish” below.** To change it or take it down later, just say so here.
+  - type: textarea
+    id: tool
+    attributes:
+      label: 用了什么软件？ / Which tools?
+      placeholder: 即梦、可灵、Gemini Nano Banana、Muse、剪映、Claude Code… / Jimeng, Kling, Gemini Nano Banana, Muse, CapCut, Claude Code…
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: 怎么用的？ / How did you use them?
+      description: 一步一步写，最好附上你最好用的那句提示词。 / Step by step, with your best prompt if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: 烧了多少？ / What did it cost?
+      description: Token、积分、钱、时间都行，试了几次才成？ / Tokens, credits, money or hours. How many tries?
+  - type: textarea
+    id: example
+    attributes:
+      label: 有例子吗？ / An example?
+      description: 成片链接，或者把图片拖进来。出镜的人要同意，没问过的请打码。 / A link, or drop a picture here. People in it must have agreed; pixelate the others.
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 哪里翻车了，怎么改好的？ / What went wrong, and how was it fixed?
+  - type: input
+    id: name
+    attributes:
+      label: 署什么名字？ / Which name should we show?
+      description: 写你愿意公开的，真名、网名都行。不填就用你的 GitHub 用户名。 / One you are happy to share, real or nickname. Left empty, we use your GitHub name.
+  - type: textarea
+    id: more
+    attributes:
+      label: 还想说什么？ / Anything else?
+      description: 不想放到网站上，也写在这里：「不要放」。 / If you do not want this on the site, say so here.

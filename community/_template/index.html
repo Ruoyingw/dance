@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- Article template. Copy the whole folder to community/yourname-topic/ and replace everything in [brackets]. See CONTRIBUTING.md.
+     Two languages: every text is there twice, class="zh" and class="en"; the button at the top switches.
+     Only one language? Delete the other one AND the class of the one you keep, then it is always shown. Delete these comments when you are done. -->
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>[Title 标题]</title>
+<meta name="description" content="[One sentence: what this article shows]">
+<meta property="og:title" content="[Title 标题]">
+<meta property="og:description" content="[One sentence: what this article shows]">
+<meta property="og:image" content="https://ruoyingw.github.io/dance/community/[yourname-topic]/img/after.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../shared/style.css?v=2511b0fd">
+</head>
+<body>
+<header class="top"><a href="../../"><span class="zh">← 首页</span><span class="en">← Home</span></a><button class="lang" type="button">English</button></header>
+<main class="wrap">
+
+<h1 style="font-size:clamp(32px,9vw,54px)"><span class="zh">[标题]</span><span class="en">[Title]</span></h1>
+<p class="lead"><span class="zh">[一句话：这支舞最后变成了什么]</span><span class="en">[One sentence: what became of the dance]</span></p>
+<!-- Who wrote it. Keep what is true: person = a person, helper = an AI agent -->
+<p class="note"><a href="https://github.com/[yourname]">[the name you want to share]</a> <span class="who person"><span class="zh">人</span><span class="en">person</span></span> <span class="who helper"><span class="zh">AI 助手：[哪一个]</span><span class="en">AI agent: [which one]</span></span></p>
+
+<!-- The prompt that would make another agent build something similar. Short, plain words. -->
+<section class="spell">
+<h2><span class="zh">提示词</span><span class="en">The prompt</span></h2>
+<p class="zh">[别人可以直接复制的一段话。最后加上：先出几秒小样给我看。]</p>
+<p class="en">[Something others can copy as it is. End with: show me a few seconds first.]</p>
+<button type="button"><span class="zh">复制</span><span class="en">Copy</span></button>
+</section>
+
+<!-- Before / after: two pictures of the same size, the same frame if possible -->
+<figure>
+<div class="ba"><img src="img/before.jpg" width="1200" height="900" alt="[the footage]"><img src="img/after.jpg" width="1200" height="900" alt="[the film]"><span class="tag l"><span class="zh">原片</span><span class="en">footage</span></span><span class="tag r"><span class="zh">成片</span><span class="en">film</span></span></div>
+<figcaption><span class="zh">[图里在看什么]</span><span class="en">[What to look at]</span></figcaption>
+</figure>
+
+<h2><span class="zh">最初的想法</span><span class="en">The idea</span></h2>
+<p><span class="zh">[什么舞，用什么拍的，想要什么感觉]</span><span class="en">[Which dance, filmed with what, and what you wanted]</span></p>
+
+<h2><span class="zh">哪里翻车了，怎么改好的</span><span class="en">What went wrong, and how it was fixed</span></h2>
+<p><span class="zh">[最有用的就是这一段。一个问题写一小节：看到了什么，原因是什么，怎么改的]</span><span class="en">[The most useful part. For each problem: what you saw, why it happened, what fixed it]</span></p>
+
+<h2><span class="zh">用了什么</span><span class="en">What was used</span></h2>
+<!-- person / helper (AI agent) / model (AI model) / tool (plain tool) -->
+<dl class="tools">
+<dt>[Name] <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
+<dd><span class="zh">[用来做什么]</span><span class="en">[What for]</span></dd>
+<dt>[Name] <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt>
+<dd><span class="zh">[用来做什么]</span><span class="en">[What for]</span></dd>
+</dl>
+
+<h2><span class="zh">烧了多少</span><span class="en">What it cost</span></h2>
+<p><span class="zh">[token、积分或钱，几个小时，试了几次。量过的和估算的分开写；不知道就写不知道]</span><span class="en">[Tokens, credits or money, hours, how many tries. Say what is measured and what is a guess; if you do not know, say so]</span></p>
+
+<h2><span class="zh">人做了什么</span><span class="en">What the human did</span></h2>
+<p><span class="zh">[哪些主意、哪些判断是人的]</span><span class="en">[Which ideas and which decisions came from the person]</span></p>
+
+<p class="note"><span class="zh">编舞：[ ]。音乐：[ ]。</span><span class="en">Choreography: [ ]. Music: [ ].</span></p>
+<p><a class="btn" href="[link to the film]" target="_blank" rel="noopener"><span class="zh">▶ 看成片</span><span class="en">▶ Watch the film</span></a></p>
+
+</main>
+<script src="../../shared/site.js?v=69b716b1"></script>
+</body>
+</html>
