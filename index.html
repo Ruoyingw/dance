@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
-<title>AI Sees Frames. I See the Dance. · AI 见其形，我见其神</title>
+<title>AI Captures the Frames. Dancers Find the Flow. · AI 见其形，舞者见其神</title>
 <meta name="description" content="Dance Video Editing 3.0, case studies in human–AI collaboration: how four dance videos were edited, which models and tools were used, what went wrong and how it was fixed.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ruoyingw.github.io/dance/">
-<meta property="og:title" content="AI Sees Frames. I See the Dance.">
+<meta property="og:title" content="AI Captures the Frames. Dancers Find the Flow.">
 <meta property="og:description" content="Dance Video Editing 3.0: a beginner’s way in, with AI">
 <meta property="og:image" content="https://ruoyingw.github.io/dance/shared/preview.jpg">
 <meta property="og:image:width" content="1280">
@@ -18,13 +18,16 @@
 <link rel="stylesheet" href="shared/style.css?v=eefc4c4b">
 <style>/* the title of a film stands above its picture */
 .work{display:flex;flex-direction:column}.work:only-child{max-width:520px}.work h3{order:-1;margin:0 0 8px}.work img+h3+p{margin-top:10px}.works{gap:44px 30px}
-.work .cost{font-size:14px;color:var(--soft);margin-top:2px;font-variant-numeric:tabular-nums}</style>
+.work .cost{font-size:14px;color:var(--soft);margin-top:2px;font-variant-numeric:tabular-nums}
+/* the title and the line below it: one line each on a phone, in English one line for each sentence */
+.one{white-space:nowrap}h1.one{font-size:clamp(26px,8.3vw,64px)}h1.one .en{font-size:min(.82em,42px)}h1.one .en span{display:inline-block;white-space:nowrap}h1.one .en{white-space:normal}
+.lead.one{font-size:clamp(14px,4.6vw,20px)}.lead.one .en{font-size:.78em}@media(min-width:600px){.lead.one .en{font-size:20px}}</style>
 </head>
 <body>
 <header class="top"><span></span><button class="lang" type="button">English</button></header>
 <main class="wide">
-<h1 style="font-size:clamp(36px,10vw,64px)"><span class="zh">AI 见其形，<br>我见其神</span><span class="en">AI Sees Frames.<br>I See the Dance.</span></h1>
-<p class="lead"><span class="zh">舞蹈视频编辑 3.0：<br>AI 帮我剪，小白入场</span><span class="en">Dance Video Editing 3.0:<br>a beginner’s way in, with AI</span></p>
+<h1 class="one"><span class="zh">AI 见其形，舞者见其神</span><span class="en"><span>AI Captures the Frames.</span> <span>Dancers Find the Flow.</span></span></h1>
+<p class="lead one"><span class="zh">舞蹈视频编辑 3.0：AI 帮我剪，小白入场</span><span class="en">Dance Video Editing 3.0: a beginner’s way in, with AI</span></p>
 <p><span class="zh">每个案例记录一支舞：最初的想法，用到的模型和工具，出过的错，以及怎么改好的。</span><span class="en">Each case follows one dance: the idea, the models and tools, what went wrong, and how it was fixed.</span></p>
 <p><span class="zh">做这个网站，是想和大家交流用 AI 剪舞蹈视频的方法。</span><span class="en">This site is a place to trade notes on editing dance videos with AI.</span></p>
 <p><a class="btn mine" href="setup/"><i>🐰</i><span class="zh">我的入坑指南：从安装到成片</span><span class="en">My rabbit hole: a setup guide</span></a><br><a class="btn yours" href="contribute/"><i>☀️</i><span class="zh">晒晒你的做法</span><span class="en">Show how you did it</span></a></p>
@@ -48,7 +51,7 @@
 <h2 id="ends"><span class="zh">写在最后：「古法」没有白学</span><span class="en">In the End: “old school” was worth it</span></h2>
 <p><span class="zh">这四支舞，程序是 AI 写的，画面是电脑算的。要什么、哪里不对、什么时候该停，是我说的。近一年看了很多视频，自己也一条一条地剪过，我才知道自己喜欢什么，也才跟 AI 说得清楚。一轮一轮改下来，片子里留下的是我的品味。</span><span class="en">In these four films the AI wrote the programs and the computer worked out the pictures. What to make, what was wrong and when to stop came from me. A year of watching videos and cutting my own taught me what I like, and how to put it into words an AI can use. After round upon round of changes, what stays in the films is my taste.</span> <a href="lessons/#human"><span class="zh">人具体做了什么</span><span class="en">What the human brought, in detail</span></a></p>
 <p><span class="zh">工作里也是同样的道理。AI 干活快，也不嫌烦。往哪里走、做得对不对，还得靠人多年攒下来的经验。经验越深，越能把 AI 发挥到极致。</span><span class="en">Work is no different. An AI is fast and never tires of another round. Where to go, and whether the result is right, still takes the experience a person has built up over years. The deeper that experience, the more you can get out of AI.</span></p>
-<p class="lead" style="margin-top:22px"><span class="zh">AI 见其形，我见其神。</span><span class="en">AI sees frames. I see the dance.</span></p>
+<p class="lead" style="margin-top:22px"><span class="zh">AI 见其形，舞者见其神。</span><span class="en">AI captures the frames. Dancers find the flow.</span></p>
 <h2 id="next"><span class="zh">故事还没完：Gen AI × AI Coding 初尝试</span><span class="en">The Journey Didn’t End: a first try at Gen AI × AI Coding</span></h2>
 <p><span class="zh">前四支都是我自己跳的。这一支，跳舞的是我的朋友 Xiaowei，风格和细节是我们俩一起商量出来的。水、荷花和鸳鸯是 Gen AI 生成的；抠像、让脚站稳、让颜色跟着扇子走，靠的是 AI 写代码。</span><span class="en">I danced in the first four myself. In this one my friend Xiaowei dances, and the two of us worked out the style and the details together. Gen AI made the water, the lotus and the ducks. AI coding cut out the dancer, kept the feet planted and made the color follow the silk fan.</span></p>
 <div class="works">
