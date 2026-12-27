@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>渲染太慢，怎么变快？ · Making rendering faster</title>
+<meta name="description" content="How one film went from less than one picture a second to six or seven, without a graphics card. What NumPy and Numba are.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ruoyingw.github.io/dance/faster/">
+<meta property="og:title" content="Making rendering faster 渲染太慢，怎么变快？">
+<meta property="og:description" content="How one film went from less than one picture a second to six or seven, without a graphics card. What NumPy and Numba are.">
+<meta property="og:image" content="https://ruoyingw.github.io/dance/shared/preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../shared/style.css?v=2511b0fd">
+<style>.rules{list-style:none;padding:0;margin:20px 0}.rules li{border-top:1px solid var(--line);padding:14px 0}.rules p{margin:4px 0}.now{font-weight:600}.tb{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:20px 0 6px;font-size:16px;line-height:1.5}
+th,td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600}</style>
+</head>
+<body>
+<header class="top"><a href="../"><span class="zh">← 首页</span><span class="en">← Home</span></a><button class="lang" type="button">English</button></header>
+<main class="wrap">
+<h1 style="font-size:clamp(32px,9vw,54px)"><span class="zh">渲染太慢，怎么变快？</span><span class="en">Making rendering faster</span></h1>
+<p class="lead"><span class="zh">做花鼓灯《<a href="../huagudeng/">鸳鸯戏</a>》的时候，原来一秒钟画不完一张，后来能画六七张。电脑没换，也没有用显卡。</span><span class="en">While we were making <a href="../huagudeng/"><em>Anhui Huagudeng</em></a>, each picture took more than a second at first. In the end the computer drew six or seven a second. It is the same computer, and no graphics card is used.</span></p>
+<p><span class="zh">不知道渲染是什么，可以先看<a href="../render/">这一页</a>。</span><span class="en">New to rendering? <a href="../render/">Start here</a>.</span></p>
+
+<section class="spell"><h2><span class="zh">提示词</span><span class="en">The prompt</span></h2>
+<p class="zh">渲染太慢了，帮我提速。先量清楚每一步各花多少时间，告诉我最慢的是哪几步，再从最慢的改起。改完拿新旧画面逐张比较，肉眼看不出差别才算数。跑之前先看内存够不够，一次只跑一个。先用几秒的片段试。</p>
+<p class="en">Rendering is too slow. Please make it faster. First measure how long each step takes and tell me which are the slowest, then start with those. Afterwards compare the old and new pictures one by one; it only counts if the eye can see no difference. Check the free memory before you run anything, and run one job at a time. Try it on a few seconds first.</p>
+<button type="button"><span class="zh">复制</span><span class="en">Copy</span></button></section>
+
+<h2><span class="zh">NumPy 和 Numba 是什么</span><span class="en">What NumPy and Numba are</span></h2>
+<p><span class="zh">名字像，其实是两样东西。它们都是 Python 的免费工具，Python 是 AI 给我们写程序用的语言。</span><span class="en">The names look alike, but they are two different things. Both are free tools for Python, the language the AI writes our programs in.</span></p>
+<p><span class="zh">一张画面有两百万个点。每个点都要做好几步：放上人、换背景、调颜色、压暗四边。</span><span class="en">One picture has two million dots. Each of them goes through several steps: put in the dancer, change the background, adjust the color, darken the border.</span></p>
+<ul class="rules">
+<li><p class="now"><span class="zh">只用 Python：一个点一个点地做，每一步都现翻菜谱。</span><span class="en">Python alone: one dot at a time, looking up the recipe at every step.</span></p><p><span class="zh">最好写，也最慢。</span><span class="en">Easy to write, and very slow.</span></p></li>
+<li><p class="now"><span class="zh">NumPy：一次做一道工序，整张一起做。</span><span class="en">NumPy: one step at a time, for the whole picture at once.</span></p><p><span class="zh">像流水线。先把两百万个点全部切好，端到桌上；再全部下锅，再端到桌上。每道工序都很快，但总在端来端去，桌子（内存）也占得满满的。</span><span class="en">Like a big kitchen. All two million dots are chopped and carried to the table, then all are cooked and carried to the table again. Each step is quick, but there is a lot of carrying, and the table (the memory) fills up.</span></p></li>
+<li><p class="now"><span class="zh">Numba：把菜谱翻译成机器自己的话，一个点从头做到尾。</span><span class="en">Numba: translates the recipe into the machine’s own language, and finishes each dot in one go.</span></p><p><span class="zh">不用端来端去，也不用现翻菜谱。第一次要花一点时间翻译，以后就快了。</span><span class="en">No carrying, no looking things up. The translation takes a moment the first time; after that it is fast.</span></p></li>
+</ul>
+<p><span class="zh">我们拿一张竖屏画面试了一次，做的事一样，结果也一样：</span><span class="en">We tried it on one upright picture. The work is the same and so is the result:</span></p>
+<div class="tb"><table>
+<tr><th></th><th><span class="zh">一张画面</span><span class="en">One picture</span></th></tr>
+<tr><th><span class="zh">只用 Python</span><span class="en">Python alone</span></th><td><span class="zh">约 7.4 秒</span><span class="en">about 7.4 s</span></td></tr>
+<tr><th>NumPy</th><td><span class="zh">约 0.13 秒</span><span class="en">about 0.13 s</span></td></tr>
+<tr><th>Numba</th><td><span class="zh">约 0.009 秒</span><span class="en">about 0.009 s</span></td></tr>
+</table></div>
+<p class="note"><span class="zh">都只用处理器的一个核。只用 Python 的那次只算了一小条，再按比例推算。Numba 第一次运行另外要半秒左右翻译。换一件事做，差距会不一样。</span><span class="en">All on a single processor core. Python alone was timed on a narrow strip and scaled up. Numba needs about half a second extra for translating the first time. With other work the gap will differ.</span></p>
+<p><span class="zh">Numba 不是来代替 NumPy 的，它们常常一起用：平时用 NumPy，简单好写；最慢的那几步，再换成 Numba。</span><span class="en">Numba does not replace NumPy. They are often used together: NumPy for most things, because it is short and simple, and Numba for the few steps that are slowest.</span></p>
+
+<h2><span class="zh">这一次，我们改了什么</span><span class="en">What we changed this time</span></h2>
+<ul class="rules">
+<li><p class="now"><span class="zh">先量，再改。</span><span class="en">Measure first.</span></p><p><span class="zh">光靠猜，很容易改错地方。量了才知道，每张画面有四分之一秒，花在反复向电脑借内存、还内存上，跟画画没关系。</span><span class="en">Guessing often leads to the wrong place. Measuring showed that a quarter of a second per picture went into borrowing memory from the computer and giving it back, which has nothing to do with drawing.</span></p></li>
+<li><p class="now"><span class="zh">几个工人一起画，共用一套素材。</span><span class="en">Several workers, one set of materials.</span></p><p><span class="zh">原来是一个人画，电脑大半闲着。现在四个工人各画各的一张，背景、花、人都放在中间共用，不用每人搬一份。</span><span class="en">There used to be one worker, and most of the computer stood idle. Now four of them each draw their own picture, and share the background, the flowers and the dancer instead of keeping a copy each.</span></p></li>
+<li><p class="now"><span class="zh">只算用得到的地方。</span><span class="en">Only work out what is needed.</span></p><p><span class="zh">影子只在脚边，就不用把整张画面都算一遍。</span><span class="en">If the shadow is only near the feet, there is no need to go over the whole picture.</span></p></li>
+<li><p class="now"><span class="zh">本来就模糊的，在小图上算。</span><span class="en">Work out blurry things on a small picture.</span></p><p><span class="zh">一大片柔光，缩小到四分之一算好，再放大回来，眼睛看不出来。</span><span class="en">A wide soft glow can be made at a quarter of the size and enlarged again. The eye cannot tell.</span></p></li>
+<li><p class="now"><span class="zh">最慢的几步换成 Numba。</span><span class="en">Numba for the slowest steps.</span></p><p><span class="zh">就是上面说的，一个点从头做到尾。</span><span class="en">As above: each dot is finished in one go.</span></p></li>
+<li><p class="now"><span class="zh">只重画改过的那两秒。</span><span class="en">Only redraw the two seconds that changed.</span></p><p><span class="zh">整条片子切成两秒一段存着。改了哪段，就只重画哪段，再接起来。</span><span class="en">The film is kept in pieces of two seconds. Change one, and only that piece is drawn again and joined up.</span></p></li>
+</ul>
+
+<h2><span class="zh">快了多少</span><span class="en">How much faster</span></h2>
+<div class="tb"><table>
+<tr><th></th><th><span class="zh">一秒能画</span><span class="en">Pictures a second</span></th></tr>
+<tr><th><span class="zh">原来</span><span class="en">Before</span></th><td><span class="zh">0.87 张</span><span class="en">0.87</span></td></tr>
+<tr><th><span class="zh">内存、四个工人、只算用得到的</span><span class="en">Memory, four workers, only what is needed</span></th><td><span class="zh">3.9 张 *</span><span class="en">3.9 *</span></td></tr>
+<tr><th><span class="zh">再加上 Numba 和小图上算模糊</span><span class="en">Plus Numba and small blurs</span></th><td><span class="zh">6–7 张</span><span class="en">6–7</span></td></tr>
+</table></div>
+<p class="note"><span class="zh">* 这一行只算画画的时间，没算最后压缩成视频，所以实际会再慢一点。另外两行都算了。都是用几秒的片段量的，竖屏 1080×1920。镜头远近不同，速度也不同。</span><span class="en">* Drawing only, without packing the pictures into a video at the end, so in practice a little slower. The other two rows include it. Measured on pieces of a few seconds, upright, 1080×1920. Close and distant shots differ.</span></p>
+
+<h2><span class="zh">一个教训</span><span class="en">A lesson</span></h2>
+<p><span class="zh">慢的时候，很容易想到多开几个一起跑。做《鸳鸯戏》的时候，我们有一次三个渲染加一个检查同时开着，把内存用光了，电脑自动关掉了一批程序，只好全部停下来。</span><span class="en">When things are slow, it is tempting to start several jobs at once. Once we had three renders and a check running together. They used up all the memory, the computer closed a number of programs by itself, and everything had to stop.</span></p>
+<p><span class="zh">所以先看内存够不够，一次只跑一个，把这一个做快。</span><span class="en">So check the memory first, run one job at a time, and make that one fast.</span></p>
+
+<h2><span class="zh">快了，画面变了吗</span><span class="en">Is the picture still the same?</span></h2>
+<p><span class="zh">第一轮改完，抽了 11 个时间点比较，新旧画面每个点都一样。第二轮有一点点差别，因为模糊是在小图上算的：颜色一共 255 级，大多数点最多差 2 级，眼睛看不出来。</span><span class="en">After the first round we compared 11 moments, and every dot was the same. After the second there is a tiny difference, because blurs are now made on a small picture: of 255 levels of color, most dots differ by two at most, which the eye cannot see.</span></p>
+<p class="lead"><span class="zh">一句话：先量，再从最慢的改起，改完要比较。</span><span class="en">In short: measure, fix the slowest step, then compare.</span></p>
+<p><a href="../setup/#cloud"><span class="zh">自己的电脑还是云端，CPU 还是 GPU？</span><span class="en">Your own computer or the cloud, CPU or GPU?</span></a></p>
+</main>
+<script src="../shared/site.js?v=69b716b1"></script>
+</body>
+</html>
