@@ -23,7 +23,7 @@ const io = new IntersectionObserver(es => es.forEach(({ target: v, isIntersectin
 document.querySelectorAll("video").forEach(v => { v.muted = v.loop = v.playsInline = true; if (still) v.controls = true; io.observe(v) });
 // "copy" under the one-sentence prompt (works without https too)
 document.querySelectorAll(".spell button").forEach(b => b.onclick = async () => {
-  const zh = root.dataset.lang === "zh", old = b.innerHTML, text = b.parentElement.querySelector("p." + root.dataset.lang).textContent.trim();
+  const zh = root.dataset.lang === "zh", old = b.innerHTML, text = (b.parentElement.querySelector("p." + root.dataset.lang) || b.parentElement.querySelector("p")).textContent.trim();
   let ok = false;
   try { await navigator.clipboard.writeText(text); ok = true } catch {
     const t = document.createElement("textarea"); t.value = text; t.readOnly = true; t.style.cssText = "position:fixed;top:0;opacity:0";

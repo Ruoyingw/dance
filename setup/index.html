@@ -15,7 +15,7 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/style.css?v=2511b0fd">
 <style>.tb{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:20px 0 6px;font-size:16px;line-height:1.5}th,td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}.win{color:#8c2323;font-weight:600}</style>
 </head>
 <body>
@@ -40,7 +40,7 @@
 <li><span class="zh"><a href="https://wisprflow.ai/">Wispr Flow</a>：说英文的人用得多。免费版有用量限制。</span><span class="en"><a href="https://wisprflow.ai/">Wispr Flow</a>: Popular with English speakers. The free plan is limited.</span></li>
 <li><span class="zh">手机自带的听写：不用装，先试试也行。</span><span class="en">The dictation built into the phone: nothing to install, good for a first try.</span></li>
 </ul>
-<p class="note"><span class="zh">这几款是查资料列的，我们只长期用过豆包。语音一般要传到云端识别，密码和隐私不要用嘴说。</span><span class="en">This list comes from reading; Doubao is the only one we have used for long. Speech is usually sent to the cloud to be recognised, so do not dictate passwords or private matters.</span></p>
+<p class="note"><span class="zh">这几款是查资料列的，我们只长期用过豆包。语音一般要传到云端识别，密码和隐私不要用嘴说。</span><span class="en">This list comes from reading; Doubao is the only one we have used for long. Speech is usually sent to the cloud to be recognized, so do not dictate passwords or private matters.</span></p>
 <h3>5. <span class="zh">把视频放进一个文件夹，开始说话</span><span class="en">Put the video in a folder and start talking</span></h3>
 <p><span class="zh">告诉它视频在哪、想要什么，先要几秒小样。OpenCV、FFmpeg 这些工具不用自己装，让它装。每支舞的页面开头都有一句提示词，可以直接复制。</span><span class="en">Say where the video is and what you want, and ask for a few seconds first. There is no need to install OpenCV or FFmpeg yourself; let it do that. Every film page here begins with a prompt you can copy.</span></p>
 <h3>6. <span class="zh">抠像太慢，再借一块显卡</span><span class="en">If cutting out is too slow, borrow a graphics card</span></h3>
@@ -64,7 +64,8 @@
 <tr><th><a href="../wuming/"><span class="zh">無名</span><span class="en">Nameless</span></a></th><td><span class="zh">25 小时</span><span class="en">25 h</span></td><td><span class="zh">9,600 万</span><span class="en">96 M</span></td><td>≈ $48</td></tr>
 <tr><th><a href="../dongmian/"><span class="zh">冬眠和花絮</span><span class="en">Winter Sleep and clip</span></a></th><td><span class="zh">5.5 小时*</span><span class="en">5.5 h*</span></td><td><span class="zh">5,500 万</span><span class="en">55 M</span></td><td>≈ $37</td></tr>
 <tr><th><a href="../duandian/"><span class="zh">断点</span><span class="en">Where We Left Off</span></a></th><td><span class="zh">5.5 小时</span><span class="en">5.5 h</span></td><td><span class="zh">3,700 万</span><span class="en">37 M</span></td><td>≈ $20</td></tr>
-<tr><th><span class="zh">一共</span><span class="en">Together</span></th><td></td><td><span class="zh">3.1 亿</span><span class="en">314&nbsp;M</span></td><td>≈ $168</td></tr>
+<tr><th><a href="../huagudeng/"><span class="zh">鸳鸯戏（续集）</span><span class="en">Anhui Huagudeng (follow-up)</span></a></th><td><span class="zh">12.5 小时</span><span class="en">12.5 h</span></td><td><span class="zh">1.35 亿</span><span class="en">135&nbsp;M</span></td><td>≈ $72</td></tr>
+<tr><th><span class="zh">一共</span><span class="en">Together</span></th><td></td><td><span class="zh">4.5 亿</span><span class="en">449&nbsp;M</span></td><td>≈ $239</td></tr>
 </table></div>
 <p class="note"><span class="zh">* 只算成片，花絮改到第二天。时间从第一句话算到成片，包括等待和睡觉。token 从对话记录里数出来，写文案、聊天也在里面，做这个网站不在里面。价格是 Claude Opus 5.6 在 2026 年 12 月的 <a href="https://platform.claude.com/docs/en/about-claude/pricing">API 价</a>。Colab 和电费没有算。</span><span class="en">* The film alone; the clip went on into the next day. Time runs from the first message to the finished film, waiting and sleep included. Tokens were counted from the chat logs, with captions and chatting, without this website. Prices are the <a href="https://platform.claude.com/docs/en/about-claude/pricing">API prices</a> of Claude Opus 5.6 in December 2026. Colab and electricity are not included.</span></p>
 <p><span class="zh">为什么这么多？AI 每走一步，都要把前面的对话重读一遍。大约 97% 的 token 是这样重读的，单价很低。想省，就一支舞开一个新对话，做完就换。电脑抠像、渲染不花 token。</span><span class="en">Why so many? At every step the AI reads the conversation again from the start. About 97% of the tokens are such re-reading, at a very low price. To save, start a new conversation for each dance. Cutting out and rendering on the computer use no tokens.</span></p>
@@ -88,6 +89,6 @@
 <p><span class="zh"><b>一句话：抠像去云端，合成在家里。</b></span><span class="en"><b>In short: cut out in the cloud, put together at home.</b></span></p>
 <p class="note"><a href="../basics/"><span class="zh">哪些是 AI，哪些是工具？</span><span class="en">What is AI, what is a tool?</span></a></p>
 </main>
-<script src="../shared/site.js"></script>
+<script src="../shared/site.js?v=69b716b1"></script>
 </body>
 </html>

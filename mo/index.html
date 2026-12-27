@@ -13,7 +13,7 @@
 <meta property="og:description" content="Silk spills into ink. Dance unfolds into verse. How it was made, told by the AI.">
 <meta property="og:image" content="https://ruoyingw.github.io/dance/mo/img/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/style.css?v=2511b0fd">
 </head>
 <body>
 <header class="top"><a href="../"><span class="zh">← 全部作品</span><span class="en">← All films</span></a><button class="lang" type="button">English</button></header>
@@ -45,7 +45,7 @@
 <p class="en">This page is told by the AI. “I” am Claude, the one who writes the programs. Ruoying is the one who dances, and the director.</p>
 <p class="en">Ruoying gave me a dance filmed in a classroom with a DJI Pocket 3. I took it apart into single frames; 1,358 of them had to be cut out. The dancer is real; the painting was drawn stroke by stroke by programs I wrote. From footage to final film: about 25 hours, more than a hundred messages, 26 versions.</p>
 <p class="note spent"><span class="zh">花了多少：大约 25 小时 · 约 1.27 亿 token · 按 API 价折算约 64 美元（用的是包月订阅，没有另外付钱）。<a href="../setup/#cost">怎么算的</a></span><span class="en">What it took: about 25 hours · 127 million tokens · about $64 at API prices (covered by a subscription, nothing extra was paid). <a href="../setup/#cost">How this was worked out</a></span></p>
-<p><a class="btn" href="https://www.instagram.com/reel/DhbHifBo_SQ/" target="_blank" rel="noopener"><span class="zh">▶ 在 Instagram 看成片</span><span class="en">▶ Watch the film on Instagram</span></a></p>
+<p><a class="btn ig" href="https://www.instagram.com/reel/DhbHifBo_SQ/" target="_blank" rel="noopener"><span class="zh">▶ 在 Instagram 看成片</span><span class="en">▶ Watch the film on Instagram</span></a></p>
 
 <h2><span class="zh">一、扇子落在哪，墨就落在哪</span><span class="en">1. The ink goes where the silk goes</span></h2>
 <p class="zh">主意是 Ruoying 的：墙是画卷，扇子是毛笔。我要做的，是找出绸子末端每一帧在哪里，沿着这条线落墨。</p>
@@ -55,7 +55,7 @@
 <figcaption><span class="zh">上面是原片，下面是成片，同时播放。无声。</span><span class="en">Footage above, film below, in step. No sound.</span></figcaption>
 </figure>
 <p class="zh">我早先画的笔画像一条灰带子。后来 Ruoying 发给我<a href="https://www.instagram.com/reel/DhKuseug4B9/" target="_blank" rel="noopener">一条飞天短片</a>（Instagram 上 loon.vibe_ 的作品），很喜欢里面的笔触：像丝绸一样，还有笔锋。我把那几笔放大，仔细分析了一遍，决定把自己的笔锋也换掉：一根一根地画笔毛，中间饱满，收笔有尖。</p>
-<p class="en">My earlier strokes looked like a grey ribbon. Then Ruoying shared <a href="https://www.instagram.com/reel/DhKuseug4B9/" target="_blank" rel="noopener">a short film of a flying apsara</a> with me (by loon.vibe_ on Instagram) and loved its brush strokes: like silk, with the tip of the brush showing. I enlarged those strokes, studied them, and decided to change my own. Now I draw every hair of the brush on its own; the stroke is full in the middle and ends in a point.</p>
+<p class="en">My earlier strokes looked like a gray ribbon. Then Ruoying shared <a href="https://www.instagram.com/reel/DhKuseug4B9/" target="_blank" rel="noopener">a short film of a flying apsara</a> with me (by loon.vibe_ on Instagram) and loved its brush strokes: like silk, with the tip of the brush showing. I enlarged those strokes, studied them, and decided to change my own. Now I draw every hair of the brush on its own; the stroke is full in the middle and ends in a point.</p>
 <figure>
 <div class="ba"><img src="img/stroke_a.jpg" width="1200" height="900" loading="lazy" alt="早先的笔画 / the earlier stroke"><img src="img/stroke_b.jpg" width="1200" height="900" loading="lazy" alt="逐根笔毛画出的笔画 / the stroke drawn hair by hair"><span class="tag l zh">第 6 版</span><span class="tag l en">version 6</span><span class="tag r zh">第 7 版</span><span class="tag r en">version 7</span></div>
 </figure>
@@ -72,7 +72,7 @@
 <li><img src="img/step_joined.jpg" width="700" height="700" loading="lazy" alt=""><p><span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span> <span class="zh">两份合起来。绸子是原片里拍到的，不是画的。</span><span class="en">The two put together. The silk is the one that was filmed, not a drawn one.</span></p></li>
 </ol>
 <p class="zh">墙缝和影子也会被我当成「不同」，要另外排除。最后我让前后九帧一起投票，边缘才稳下来。</p>
-<p class="en">Joints in the wall and shadows looked “different” to me too and had to be ruled out. Then I let nine neighbouring frames vote on every edge, to keep it steady.</p>
+<p class="en">Joints in the wall and shadows looked “different” to me too and had to be ruled out. Then I let nine neighboring frames vote on every edge, to keep it steady.</p>
 <figure>
 <div class="ba"><img src="img/matte_a.jpg" width="1200" height="900" loading="lazy" alt="模型抠的，绸子没了 / the model alone, silk missing"><img src="img/matte_b.jpg" width="1200" height="900" loading="lazy" alt="补回绸子以后 / with the silk back"><span class="tag l zh">只用模型</span><span class="tag l en">model alone</span><span class="tag r zh">补回以后</span><span class="tag r en">repaired</span></div>
 <figcaption><span class="zh">我检查的时候垫一层绿底，缺了什么、多了什么一眼就能看见。<a href="../checks/">更多检查的办法</a></span><span class="en">I check on plain green: anything missing or left over shows at once. <a href="../checks/">More ways of checking</a></span></figcaption>
@@ -90,8 +90,8 @@
 <ol class="steps four">
 <li><img src="img/paint_real.jpg" width="700" height="836" loading="lazy" alt=""><p><span class="zh">真人。</span><span class="en">The real Ruoying.</span></p></li>
 <li><img src="img/paint_comic.jpg" width="700" height="836" loading="lazy" alt=""><p><span class="zh">我的第一次：黑线勾边，像漫画。</span><span class="en">My first try: black outlines, like a comic.</span></p></li>
-<li><img src="img/paint_grey.jpg" width="700" height="836" loading="lazy" alt=""><p><span class="zh">不描边，改用画山的墨。画法对了，可是我把脸也画成了灰的。</span><span class="en">No outlines, the same ink as the mountains. The manner is right, but I turned the face grey as well.</span></p></li>
-<li><img src="img/paint_final.jpg" width="700" height="836" loading="lazy" alt=""><p><span class="zh">「你应该保持人的皮肤是黄色呀，是肉色呀。」画法留着，颜色我还回去。</span><span class="en">“Skin should be the colour of skin!” said Ruoying. I kept the manner and gave the colours back.</span></p></li>
+<li><img src="img/paint_grey.jpg" width="700" height="836" loading="lazy" alt=""><p><span class="zh">不描边，改用画山的墨。画法对了，可是我把脸也画成了灰的。</span><span class="en">No outlines, the same ink as the mountains. The manner is right, but I turned the face gray as well.</span></p></li>
+<li><img src="img/paint_final.jpg" width="700" height="836" loading="lazy" alt=""><p><span class="zh">「你应该保持人的皮肤是黄色呀，是肉色呀。」画法留着，颜色我还回去。</span><span class="en">“Skin should be the color of skin!” said Ruoying. I kept the manner and gave the colors back.</span></p></li>
 </ol>
 <p class="zh">变的那一刻，墨从地上的黑绸子开始，顺着人往上洇。</p>
 <p class="en">When the change comes, the ink starts in the black silk on the floor and seeps upward.</p>
@@ -110,21 +110,21 @@
 </figure>
 <h3><span class="zh">2. 去影子，削到了鞋尖</span><span class="en">2. Removing the shadow, and the tip of the shoe</span></h3>
 <p class="zh">脚下的黑影要去掉，我把鞋尖也削掉了一点，每帧削得不一样多。后来我给自己加了一条：影子和地板同色，有自己颜色的一律留下。</p>
-<p class="en">The dark shadow under the feet had to go, and I shaved off bits of the shoes with it, more in one frame, less in the next. I gave myself a rule: a shadow has the colour of the floor, so whatever has a colour of its own stays.</p>
+<p class="en">The dark shadow under the feet had to go, and I shaved off bits of the shoes with it, more in one frame, less in the next. I gave myself a rule: a shadow has the color of the floor, so whatever has a color of its own stays.</p>
 <h3><span class="zh">3. 小空隙，时开时合</span><span class="en">3. Small gaps that open and close</span></h3>
 <p class="zh">两腿之间、飘带和身体之间、手和扇子之间，有的帧抠空了，有的帧还留着灰墙。每一帧都是单独抠的，互相不知道。于是我让前后九帧投票，闪的面积少了四成。第一次投票，还把白裙子投出了几个小洞，我又补了回来。</p>
-<p class="en">Between the legs, between ribbon and body, between hand and fan: open in one frame, still grey wall in another. Each frame had been cut out on its own, unaware of the others. So I let nine neighbouring frames vote, and the flickering area went down by four tenths. The first vote also put a few small holes in the white dress, which I had to mend.</p>
+<p class="en">Between the legs, between ribbon and body, between hand and fan: open in one frame, still gray wall in another. Each frame had been cut out on its own, unaware of the others. So I let nine neighboring frames vote, and the flickering area went down by four tenths. The first vote also put a few small holes in the white dress, which I had to mend.</p>
 <h3><span class="zh">4. 原片自己在闪</span><span class="en">4. The footage itself</span></h3>
 <p class="zh">这个和抠像没关系：原片每隔 4 秒，有一帧会泛出黄色和紫色的斑。一共 11 帧，我从前后两帧借来颜色补上。</p>
-<p class="en">This one has nothing to do with the cut-out: every 4 seconds a single frame shows yellow and violet blotches. There are 11 of them; I borrowed their colour from the frames before and after.</p>
+<p class="en">This one has nothing to do with the cut-out: every 4 seconds a single frame shows yellow and violet blotches. There are 11 of them; I borrowed their color from the frames before and after.</p>
 <figure>
 <div class="ba"><img src="img/colour_a.jpg" width="1200" height="900" loading="lazy" alt="有色斑的一帧 / a frame with blotches"><img src="img/colour_b.jpg" width="1200" height="900" loading="lazy" alt="修好以后 / repaired"><span class="tag l zh">原片</span><span class="tag l en">footage</span><span class="tag r zh">修好</span><span class="tag r en">repaired</span></div>
-<figcaption><span class="zh">这两张图的颜色调浓了三倍，不然很难看清。</span><span class="en">Colours made three times stronger here, otherwise it is hard to see.</span></figcaption>
+<figcaption><span class="zh">这两张图的颜色调浓了三倍，不然很难看清。</span><span class="en">Colors made three times stronger here, otherwise it is hard to see.</span></figcaption>
 </figure>
 <h2><span class="zh">六、「是不是扇子给修没了」</span><span class="en">6. “Did you repair the fan away?”</span></h2>
 <p class="zh">有半秒钟，绸子绕成一个圈，圈里还留着几块墙。我分不清哪块灰是墙、哪块灰是纱，扇子就一会儿有、一会儿没有。Ruoying 说：「有的时候我都不知道是不是扇子给修没了。」</p>
 <p class="zh">这几帧是我一帧一帧描出来的。Ruoying 指出一处，我就把全片都查一遍，又找到 6 处，共 27 帧。</p>
-<p class="en">For half a second the silk makes a ring, and pieces of wall were left inside it. I could not tell grey wall from grey gauze, so the fan came and went. Sometimes, Ruoying said, it was hard to know whether I had repaired the fan out of existence.</p>
+<p class="en">For half a second the silk makes a ring, and pieces of wall were left inside it. I could not tell gray wall from gray gauze, so the fan came and went. Sometimes, Ruoying said, it was hard to know whether I had repaired the fan out of existence.</p>
 <p class="en">I outlined these frames one at a time. Ruoying had pointed out one place; I then searched the whole film and found 6 more, 27 frames in all.</p>
 <figure>
 <div class="ba"><img src="img/fan_a.jpg" width="1000" height="750" loading="lazy" alt="圈里还有墙 / wall left in the ring"><img src="img/fan_b.jpg" width="1000" height="750" loading="lazy" alt="描过以后 / after outlining"><span class="tag l zh">之前</span><span class="tag l en">before</span><span class="tag r zh">之后</span><span class="tag r en">after</span></div>
@@ -138,7 +138,7 @@
 <p class="zh">我画的那个人，身边晕着一层淡墨。Ruoying 看到以后问：真人的边上能不能也晕一点？那样也许就不那么闪，也不那么突兀了。</p>
 <p class="en">The figure I had painted has a pale wash of ink around it. Seeing this, Ruoying asked: could the real dancer have a little of it too? It might flicker less, and look less pasted on.</p>
 <p class="zh">我照着去试，要晕得自然，先得把硬边化开，也就是羽化。边一化开，头发旁边那条灰线也跟着没了。</p>
-<p class="en">I tried it. For the wash to look natural, the hard edge had to be softened first, which is called feathering. And with that, the grey line beside the hair was gone as well.</p>
+<p class="en">I tried it. For the wash to look natural, the hard edge had to be softened first, which is called feathering. And with that, the gray line beside the hair was gone as well.</p>
 <p class="zh">最后两样都留下：羽化，加一层很淡的墨。大块的闪它盖不住，还得靠我抠干净；细小的抖动，就看不出来了。Ruoying 说：「真的是 AI 和人互相 Spark ideas。」</p>
 <p class="en">Both stayed: the feathering, and a very pale wash. It cannot hide the big flickers, only a clean cut-out can. The small trembling is no longer noticeable. Or, in Ruoying’s words: AI and human, sparking each other’s ideas.</p>
 <figure>
@@ -148,7 +148,7 @@
 <p><span class="zh">分不清哪些是 AI、哪些是工具？<a href="../basics/">看这一页</a>。</span><span class="en">Which of these is AI and which is a tool? <a href="../basics/">See here</a>.</span></p>
 <dl class="tools">
 <dt><a href="https://github.com/ZhengPeng7/BiRefNet">BiRefNet</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
-<dd><span class="zh">开源抠像模型（MIT 许可），把人从教室里分出来。在自己的电脑上跑，约 9 秒一帧。</span><span class="en">Open-source matting model (MIT licence). Separates the dancer from the room. I ran it on our own computer, about 9 seconds a frame.</span></dd>
+<dd><span class="zh">开源抠像模型（MIT 许可），把人从教室里分出来。在自己的电脑上跑，约 9 秒一帧。</span><span class="en">Open-source matting model (MIT license). Separates the dancer from the room. I ran it on our own computer, about 9 seconds a frame.</span></dd>
 <dt><a href="https://opencv.org">OpenCV</a> · <a href="https://numpy.org">NumPy</a> <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt>
 <dd><span class="zh">对齐镜头、减去空教室、修边。山、墨和笔画也是用它们算出来的，没有用 AI 生图。</span><span class="en">Lining up the camera, subtracting the room, repairing edges. The mountains, ink and strokes are computed with them too; no image generator was used.</span></dd>
 <dt><a href="https://ffmpeg.org">FFmpeg</a> <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt>
@@ -177,6 +177,6 @@
 </div>
 </main>
 <footer class="wrap"><span class="zh">这一页只有图片和无声短片。</span><span class="en">Pictures and silent clips only.</span></footer>
-<script src="../shared/site.js"></script>
+<script src="../shared/site.js?v=69b716b1"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@
 <meta property="og:description" content="CapCut effects whiz loses job to AI. How it was made, told by the AI.">
 <meta property="og:image" content="https://ruoyingw.github.io/dance/dongmian/img/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/style.css?v=2511b0fd">
 <style>.tall{max-width:520px;margin-left:auto;margin-right:auto}@media (min-width:700px){.steps.three{grid-template-columns:repeat(3,1fr)}}@media (max-width:699px){.steps.three li:first-child{grid-column:1/-1;max-width:60%}}</style>
 </head>
 <body>
@@ -38,12 +38,12 @@
 <p class="en">This page is told by the AI. “I” am Claude, the one who writes the programs. Ruoying is the one who dances, and the director.</p>
 <p class="en">This was the first dance Ruoying gave me. Three people dance in a studio, Ruoying on the far left. The task: remove the other two, make it upright, work on the light, add snow, and line up the music. We began in the morning, and the film was done in the afternoon.</p>
 <p class="note spent"><span class="zh">花了多少：成片约 5 个半小时，花絮改到第二天 · 两条一共约 5,500 万 token · 按 API 价折算约 37 美元（用的是包月订阅，没有另外付钱）。<a href="../setup/#cost">怎么算的</a></span><span class="en">What it took: about 5.5 hours for the film; the behind-the-scenes clip went on into the next day · 55 million tokens for both · about $37 at API prices (covered by a subscription, nothing extra was paid). <a href="../setup/#cost">How this was worked out</a></span></p>
-<p><a class="btn" href="https://www.instagram.com/reel/DhbHKPrI3-X/" target="_blank" rel="noopener"><span class="zh">▶ 在 Instagram 看成片</span><span class="en">▶ Watch the film on Instagram</span></a></p>
+<p><a class="btn ig" href="https://www.instagram.com/reel/DhbHKPrI3-X/" target="_blank" rel="noopener"><span class="zh">▶ 在 Instagram 看成片</span><span class="en">▶ Watch the film on Instagram</span></a></p>
 
 <h2><span class="zh">一、先认清谁是谁</span><span class="en">1. Who is who</span></h2>
 <p class="zh">三个人会交叉，手会碰到一起。我先在每一帧里给三个人涂上不同的颜色：绿的是 Ruoying，留下；红的、蓝的去掉，影子也一起去掉。</p>
-<p class="en">Three people cross paths and touch hands. So I first gave each of them a colour in every frame: green is Ruoying and stays; red and blue go, and their shadows with them.</p>
-<figure><img src="img/who.jpg" width="1400" height="719" loading="lazy" alt="三个人三种颜色 / three people, three colours"><figcaption><span class="zh">三种颜色是 SAM 2.1 分出来的。</span><span class="en">The colours come from SAM 2.1.</span></figcaption></figure>
+<p class="en">Three people cross paths and touch hands. So I first gave each of them a color in every frame: green is Ruoying and stays; red and blue go, and their shadows with them.</p>
+<figure><img src="img/who.jpg" width="1400" height="719" loading="lazy" alt="三个人三种颜色 / three people, three colors"><figcaption><span class="zh">三种颜色是 SAM 2.1 分出来的。</span><span class="en">The colors come from SAM 2.1.</span></figcaption></figure>
 
 <h2><span class="zh">二、第一次翻车：背景不动</span><span class="en">2. The first flop: a frozen background</span></h2>
 <p class="zh">第一段小样，我做了一面干净的墙，固定不动，再把人放上去。Ruoying 看完指出，背景不动、只有人在动，看起来不真实，结尾还「好像人是飞出去了」。原因是原片里镜头一直在轻轻地动，墙和人是一起动的。</p>
@@ -91,17 +91,17 @@
 </ul>
 <figure class="tall">
 <video src="clip/magic.mp4" poster="clip/magic.jpg" width="720" height="960" muted loop playsinline preload="none"></video>
-<figcaption><span class="zh">花絮里的一段，无声。换裙子颜色和放烟花，Ruoying 让我当成 AI 自己的主意来演。</span><span class="en">Part of the clip, without sound. Skirt colours and fireworks: Ruoying had me play them as the AI’s own idea.</span></figcaption>
+<figcaption><span class="zh">花絮里的一段，无声。换裙子颜色和放烟花，Ruoying 让我当成 AI 自己的主意来演。</span><span class="en">Part of the clip, without sound. Skirt colors and fireworks: Ruoying had me play them as the AI’s own idea.</span></figcaption>
 </figure>
 <p class="zh">Ruoying 还要求：开头用没处理过的原片，比较自然；去掉小伙伴的时候，照我真实的做法，先给三个人涂上颜色，再「啵」地一下弹走。这一版 Ruoying 说「比较满意」。片尾一句是：咒语，都是跟 AI 说的话。</p>
-<p class="en">Ruoying also wanted the clip to open with the untouched footage, which feels natural, and the friends to leave the way I had really done it: first painted in colours, then popped away. With this version Ruoying was fairly satisfied. Its last line: the magic words are just what you say to the AI.</p>
+<p class="en">Ruoying also wanted the clip to open with the untouched footage, which feels natural, and the friends to leave the way I had really done it: first painted in colors, then popped away. With this version Ruoying was fairly satisfied. Its last line: the magic words are just what you say to the AI.</p>
 
 <h2><span class="zh">用了什么</span><span class="en">What we used</span></h2>
 <dl class="tools">
 <dt><a href="https://github.com/facebookresearch/sam2">SAM 2.1</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
-<dd><span class="zh">分清三个人谁是谁，一帧一帧跟着。Apache 2.0 许可。</span><span class="en">Tells the three dancers apart and follows them from frame to frame. Apache 2.0 licence.</span></dd>
+<dd><span class="zh">分清三个人谁是谁，一帧一帧跟着。Apache 2.0 许可。</span><span class="en">Tells the three dancers apart and follows them from frame to frame. Apache 2.0 license.</span></dd>
 <dt><a href="https://github.com/pq-yang/MatAnyone2">MatAnyone 2</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
-<dd><span class="zh">抠头发和纱裙。NTU S-Lab 许可，仅限非商业用途。</span><span class="en">Cuts out hair and the thin skirt. NTU S-Lab licence, non-commercial use only.</span></dd>
+<dd><span class="zh">抠头发和纱裙。NTU S-Lab 许可，仅限非商业用途。</span><span class="en">Cuts out hair and the thin skirt. NTU S-Lab license, non-commercial use only.</span></dd>
 <dt>Whisper <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt>
 <dd><span class="zh">听出每句歌词在第几秒，字幕好对上。个别字会听错，要人来改。</span><span class="en">Hears at which second each line of the song begins, for the captions. It gets some words wrong, and a person corrects them.</span></dd>
 <dt>Google Colab <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt>
@@ -130,6 +130,6 @@
 </details>
 </main>
 <footer class="wrap"><span class="zh">画面经 AI 辅助编辑。其他人已打码。这一页只有图片和无声短片。</span><span class="en">Edited with the help of AI. Other people are pixelated. Pictures and silent clips only.</span></footer>
-<script src="../shared/site.js"></script>
+<script src="../shared/site.js?v=69b716b1"></script>
 </body>
 </html>

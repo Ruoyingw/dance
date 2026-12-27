@@ -20,6 +20,9 @@ p{margin:12px 0}
 .lead{font-family:var(--serif);font-size:20px;color:var(--soft);margin:0 0 26px}
 .note{color:var(--soft);font-size:15px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;margin:6px 8px 6px 0}
+.btn.line{background:none;color:var(--ink);border:1px solid var(--ink)}
+/* links to Instagram, in its colours; the yellow stays left of the words, so that they can be read */
+.btn.ig{background:linear-gradient(75deg,#f9b03c 0,#e8562c 9%,#d3265f 38%,#9a2fae 74%,#5f45c9);color:#fff;font-weight:600}
 figure{margin:26px 0}
 figure>img,figure>video,.ba{border-radius:6px;overflow:hidden;background:#ddd6c6}
 figcaption{color:var(--soft);font-size:15px;line-height:1.7;margin-top:10px}
@@ -70,3 +73,8 @@ footer{margin:90px 0 40px;padding-top:20px;border-top:1px solid var(--line);colo
 .spell p{margin:8px 0 14px;font-family:var(--serif);font-size:20px;line-height:1.7}
 .spell .tip{margin:14px 0 0;font-family:inherit;font-size:15px;line-height:1.6;opacity:.8}
 .spell button{font:inherit;font-size:16px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #fff6;background:none;color:inherit;cursor:pointer}
+/* prompts quoted inside a page: a white box with a blue line, not the dark card at the top */
+.spell.small{background:none;color:inherit;padding:0;border-radius:0}
+.spell.small h2{color:var(--ink);font-size:19px}
+.spell.small p:not(.tip){font:16px/1.7 var(--sans);background:#fff;border:1.5px solid #7fa6b8;border-radius:10px;padding:12px 14px;margin:8px 0 12px}
+.spell.small button{background:#2f6f8a;border-color:#2f6f8a;color:#fff}
