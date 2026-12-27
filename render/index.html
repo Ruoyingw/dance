@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>什么叫渲染？ · What is rendering?</title>
+<meta name="description" content="What rendering is, why it is needed, how long it takes, and what makes it slow.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ruoyingw.github.io/dance/render/">
+<meta property="og:title" content="What is rendering? 什么叫渲染？">
+<meta property="og:description" content="What rendering is, why it is needed, how long it takes, and what makes it slow.">
+<meta property="og:image" content="https://ruoyingw.github.io/dance/mo/img/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../shared/style.css">
+<style>.give,.rules{list-style:none;padding:0;margin:20px 0}.give li,.rules li{border-top:1px solid var(--line);padding:14px 0}.give p,.rules p{margin:4px 0}.now{font-weight:600}.tb{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:20px 0 6px;font-size:16px;line-height:1.5}
+th,td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600}</style>
+</head>
+<body>
+<header class="top"><a href="../"><span class="zh">← 首页</span><span class="en">← Home</span></a><button class="lang" type="button">English</button></header>
+<main class="wrap">
+<h1 style="font-size:clamp(32px,9vw,54px)"><span class="zh">什么叫渲染？</span><span class="en">What is rendering?</span></h1>
+<p class="lead"><span class="zh">渲染，就是电脑照着「菜谱」，把视频一张一张画出来。</span><span class="en">Rendering is the computer following a recipe and drawing the video, one picture at a time.</span></p>
+
+<h2><span class="zh">为什么要渲染</span><span class="en">Why it is needed</span></h2>
+<p><span class="zh">AI 写好的程序只是菜谱：第几秒，山在哪里，墨走到哪里，人站在哪里。手机放不了菜谱，它只会放图片，一秒 30 张。把菜谱变成这些图片，就是渲染。</span><span class="en">The program the AI writes is only the recipe: at which second the mountain stands where, how far the ink has run, where the dancer is. A phone cannot play a recipe. It plays pictures, 30 every second. Turning the recipe into those pictures is rendering.</span></p>
+<p><span class="zh">用过剪映的话，你早就渲染过了：点「导出」以后等的那一会儿，就是在渲染。</span><span class="en">If you have used CapCut, you have already done it: the wait after you press “Export” is rendering.</span></p>
+<p><span class="zh">改了菜谱，就要重新做这道菜。所以我们总是先渲染几秒小样，点头了再做整条。</span><span class="en">Change the recipe and the dish has to be cooked again. That is why we always render a few seconds first, and the whole film only after a yes.</span></p>
+
+<h2><span class="zh">「墨」的一帧</span><span class="en">One frame of Ink</span></h2>
+<div class="ba"><img src="../mo/img/wall_a.jpg" width="1200" height="900" alt="原片里的一帧 / a frame of the footage"><img src="../mo/img/wall_b.jpg" width="1200" height="900" alt="渲染好的同一帧 / the same frame, rendered"><span class="tag l"><span class="zh">原片</span><span class="en">footage</span></span><span class="tag r"><span class="zh">渲染以后</span><span class="en">rendered</span></span></div>
+<p style="margin-top:16px"><span class="zh">电脑要铺纸、画山、算墨晕开多少、放上抠好的人、把边缘化开、写上字。这样的画面，整条有一千六百多张。</span><span class="en">The computer lays the paper, paints the mountains, works out how far the ink has spread, puts in the cut-out dancer, softens the edges and writes the words. The film has more than 1,600 such pictures.</span></p>
+
+<h2><span class="zh">要花多长时间</span><span class="en">How long it takes</span></h2>
+<div class="tb"><table>
+<tr><th></th><th><span class="zh">一帧</span><span class="en">One frame</span></th><th><span class="zh">整条</span><span class="en">Whole film</span></th></tr>
+<tr><th><span class="zh">冬眠的花絮</span><span class="en">Hibernation, the clip</span></th><td><span class="zh">约 0.2 秒</span><span class="en">about 0.2 s</span></td><td><span class="zh">38 秒，约 3 分钟</span><span class="en">38 s, about 3 min</span></td></tr>
+<tr><th><a href="../duandian/"><span class="zh">断点</span><span class="en">Breakpoint</span></a></th><td><span class="zh">1.5–2 秒</span><span class="en">1.5–2 s</span></td><td><span class="zh">25 秒，约 20 分钟</span><span class="en">25 s, about 20 min</span></td></tr>
+<tr><th><a href="../wuming/"><span class="zh">無名</span><span class="en">Nameless</span></a></th><td><span class="zh">约 1.8 秒</span><span class="en">about 1.8 s</span></td><td><span class="zh">38 秒，约 34 分钟</span><span class="en">38 s, about 34 min</span></td></tr>
+<tr><th><a href="../mo/"><span class="zh">墨</span><span class="en">Ink</span></a></th><td><span class="zh">0.5–3.3 秒</span><span class="en">0.5–3.3 s</span></td><td><span class="zh">55 秒，约 40 分钟</span><span class="en">55 s, about 40 min</span></td></tr>
+</table></div>
+<p class="note"><span class="zh">在家里没有显卡的电脑上算的，不包括抠像和排队。《断点》的整条是按每帧的时间推算的。电脑忙的时候会慢很多：「墨」中间那段，最快 10 分钟，最慢 31 分钟。</span><span class="en">On a home computer without a graphics card; cutting out the dancer and waiting in line are not included. The total for Breakpoint is worked out from the time per frame. A busy computer is much slower: the middle part of Ink took anywhere from 10 to 31 minutes.</span></p>
+
+<h2><span class="zh">什么样的渲染最慢</span><span class="en">What makes it slow</span></h2>
+<ul class="rules">
+<li><p class="now"><span class="zh">画面多。</span><span class="en">More pictures.</span></p><p><span class="zh">视频越长，张数越多。一秒 60 张，就比一秒 30 张多一倍的活。</span><span class="en">A longer film has more of them. At 60 a second there is twice the work of 30.</span></p></li>
+<li><p class="now"><span class="zh">画面大。</span><span class="en">Bigger pictures.</span></p><p><span class="zh">4K 的点数是 1080p 的四倍。「墨」最慢的是开头和结尾，因为镜头拉远，要把整幅画卷都画出来，一帧约 3.3 秒；中间跳舞的部分，一帧不到 1 秒。</span><span class="en">4K has four times the dots of 1080p. The slowest parts of Ink are the opening and the end: the camera is far back and the whole scroll has to be painted, about 3.3 seconds a frame. While the dance goes on, a frame takes less than a second.</span></p></li>
+<li><p class="now"><span class="zh">层次多。</span><span class="en">More layers.</span></p><p><span class="zh">羽毛、光、雾、影子，每加一层，每一帧都要多算一遍。</span><span class="en">Feathers, light, mist, shadow: each one is worked out again in every frame.</span></p></li>
+<li><p class="now"><span class="zh">要算真实的光。这个最慢。</span><span class="en">Real light. This is the slowest of all.</span></p><p><span class="zh">3D 动画要算光从哪里来，碰到皮肤、头发、丝绸以后怎么弹、怎么透。皮克斯的《怪兽大学》，<a href="https://gamesbeat.com/the-making-of-pixars-latest-technological-marvel-monsters-university/">一帧大约要 29 个小时</a>，用的还是上千台电脑的机房。</span><span class="en">3D animation follows the light: where it comes from, how it bounces off skin, hair and silk, how much shines through. For Pixar’s Monsters University, <a href="https://gamesbeat.com/the-making-of-pixars-latest-technological-marvel-monsters-university/">one frame took about 29 hours</a>, in a hall of some 2,000 computers.</span></p></li>
+</ul>
+
+<h2><span class="zh">像 3D，不等于是 3D</span><span class="en">Looking 3D is not being 3D</span></h2>
+<p><span class="zh">Gemini、即梦这类工具生成的视频，常常看着很立体。但它们不是 3D，走的是另一条路。做画面大致有三种办法：</span><span class="en">Videos generated by tools such as Gemini or Jimeng (Dreamina) often look very three-dimensional. They are not 3D, though; they get there another way. There are roughly three ways to make a picture:</span></p>
+<ul class="rules">
+<li><p class="now"><span class="zh">用程序画：「墨」就是这样。</span><span class="en">Drawn by a program: this is how Ink was made.</span></p><p><span class="zh">像照着步骤画画。这一笔多粗、墨晕多远，都写成规则。想改哪里就改哪里，别的地方不动。但规则没写到的，它不会画。</span><span class="en">Like drawing from written steps: how thick the stroke, how far the ink runs. You can change one thing and the rest stays put. But it cannot draw what no rule describes.</span></p></li>
+<li><p class="now"><span class="zh">用 3D 软件做：皮克斯就是这样。</span><span class="en">Built in 3D software: this is how Pixar works.</span></p><p><span class="zh">像搭一个真的布景：先做好人物、衣服、房子，再打灯，算光怎么照。镜头想从哪边拍都行。搭起来费工夫，算光也最慢。</span><span class="en">Like building a real set: make the figures, clothes and houses, put up the lamps, then work out where the light goes. The camera can stand anywhere. Building it is a lot of work, and the light is the slowest part.</span></p></li>
+<li><p class="now"><span class="zh">让 AI 生成：Gemini、即梦就是这样。</span><span class="en">Generated by AI: this is how Gemini and Jimeng work.</span></p><p><span class="zh">像一个看过无数图片的画家，凭印象画一张。里面没有搭好的布景，也没有真的算光，它只是知道光照在石头上「通常是什么样」。</span><span class="en">Like a painter who has seen countless pictures and paints from memory. There is no set inside and no light is worked out; it simply knows what light on stone usually looks like.</span></p></li>
+</ul>
+
+<h2><span class="zh">一个例子：一面石墙</span><span class="en">An example: a stone wall</span></h2>
+<p><span class="zh">我们有一张 AI 生成的园林图，石墙上有纹路，还有斑驳的光影，很好看。我问：能不能写程序，把它照样画出来？</span><span class="en">We had a picture of a garden, generated by AI, with a lovely stone wall: grain in the stone, dappled light. I asked whether a program could draw the same thing.</span></p>
+<p><span class="zh">试下来，园子能画，石头的质感画不出来，看着偏卡通。因为每道裂纹、每块光斑都要有人写成规则，根本写不完。AI 不用规则，它看过太多石墙了。</span><span class="en">It could draw the garden, but not the feel of the stone; the result looked rather like a cartoon. Every crack and every patch of light would need a rule, and there is no end to them. The AI needs no rules. It has seen a great many stone walls.</span></p>
+<p><span class="zh">可是反过来，想要同一张图更清楚一点，AI 给的却是重新画的一张：花更清楚了，石头却变了样。让它「只改这里，别的不动」，它不一定听。</span><span class="en">But it cuts the other way too. When we wanted the same picture, only sharper, the AI version came back redrawn: the flowers were clearer, and the stone had changed. Ask it to change one thing and leave the rest, and it may not listen.</span></p>
+<p><span class="zh">所以两样可以合起来用：AI 画质感，程序管位置、动作和时间，跳舞的还是真人。</span><span class="en">So the two work well together: AI for the texture, a program for place, movement and timing, and a real person for the dance.</span></p>
+
+<h2><span class="zh">那条飞天短片，比「墨」慢吗？</span><span class="en">Was the apsara film slower to make than Ink?</span></h2>
+<p><span class="zh">做「墨」的时候，我拿<a href="https://www.instagram.com/reel/DhKuseug4B9/" target="_blank" rel="noopener">这条飞天短片</a>给 AI 当过例子，想要里面那种像丝绸、有笔锋的笔触。短片是 Instagram 上 loon.vibe_ 发的，不是我们做的。</span><span class="en">While making Ink, I showed the AI <a href="https://www.instagram.com/reel/DhKuseug4B9/" target="_blank" rel="noopener">this short film of a flying apsara</a> as an example: I wanted brush strokes like its own, silky, with the tip of the brush showing. It was posted on Instagram by loon.vibe_ and is not our work.</span></p>
+<p><span class="zh">它看着很立体，头发、丝带、烛光都有。具体怎么做的，我们不知道，所以要分开说：</span><span class="en">It looks very three-dimensional, with its hair, ribbons and candlelight. We do not know how it was made, so the answer depends:</span></p>
+<ul class="rules">
+<li><p class="now"><span class="zh">如果是 3D 软件做的：比「墨」慢得多。</span><span class="en">If in 3D software: far slower than Ink.</span></p><p><span class="zh">「墨」是平的，纸、墨、真人一层层叠起来，不用算光。</span><span class="en">Ink is flat: paper, ink and a real dancer, laid one over another, with no light to work out.</span></p></li>
+<li><p class="now"><span class="zh">如果是 AI 生成的：可能和「墨」差得不多。</span><span class="en">If generated by AI: perhaps not so different from Ink.</span></p><p><span class="zh">比如开源的 Wan 2.2，<a href="https://github.com/Wan-Video/Wan2.2">一块家用显卡生成 5 秒，不到 9 分钟</a>。照这样算，45 秒要一个多小时，不满意还要重来。「墨」是 40 分钟左右，不用显卡。</span><span class="en">The open model Wan 2.2, for one, <a href="https://github.com/Wan-Video/Wan2.2">takes just under 9 minutes for 5 seconds on one home graphics card</a>. At that rate 45 seconds take over an hour, and longer if you want another try. Ink took about 40 minutes, without a graphics card.</span></p></li>
+</ul>
+<p class="lead"><span class="zh">一句话：程序画的，听话；3D 做的，逼真但慢；AI 生成的，逼真，但不一定听话。</span><span class="en">In short: a program does as it is told; 3D is lifelike but slow; AI is lifelike but may not do as it is told.</span></p>
+<p><a href="../setup/#cloud"><span class="zh">放到云端会不会快一点？</span><span class="en">Would the cloud make it faster?</span></a></p>
+</main>
+<script src="../shared/site.js"></script>
+</body>
+</html>
