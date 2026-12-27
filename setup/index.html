@@ -15,7 +15,7 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../shared/style.css?v=03846865">
+<link rel="stylesheet" href="../shared/style.css?v=eefc4c4b">
 <style>.tb{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:20px 0 6px;font-size:16px;line-height:1.5}th,td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}.win{color:#8c2323;font-weight:600}</style>
 </head>
 <body>
@@ -23,14 +23,22 @@
 <main class="wrap">
 <h1 style="font-size:clamp(32px,9vw,54px)"><span class="zh">入坑指南</span><span class="en">Down the Rabbit Hole</span></h1>
 <p class="lead"><span class="zh">不用会写程序。要一台电脑，一个订阅，和一个想法。</span><span class="en">A setup guide. No programming needed: a computer, a subscription and an idea.</span></p>
-<h2><span class="zh">上手六步</span><span class="en">Getting started</span></h2>
+<h2><span class="zh">上手四步</span><span class="en">Getting started</span></h2>
 <h3>1. <span class="zh">订阅 Claude</span><span class="en">Subscribe to Claude</span></h3>
 <p><span class="zh">Claude Code 要付费方案才能用，免费版不行。最便宜的是 Pro，每月 20 美元（2026 年 12 月的价格）。先从 Pro 开始，不够再升级。<a href="https://claude.com/pricing">看价格</a>。订阅前先看看<a href="https://www.anthropic.com/supported-countries">你所在的地区能不能用</a>。</span><span class="en">Claude Code needs a paid plan; the free one does not include it. The cheapest is Pro, 20 dollars a month (price of December 2026). Start there and upgrade if you run out. <a href="https://claude.com/pricing">See the plans</a>, and check first <a href="https://www.anthropic.com/supported-countries">whether it is available where you live</a>.</span></p>
 <h3>2. <span class="zh">在电脑上装 Claude Code</span><span class="en">Install Claude Code on a computer</span></h3>
 <p><span class="zh">Mac、Windows、Linux 都可以。不想碰命令行，就装<a href="https://code.claude.com/docs/en/desktop-quickstart">桌面版</a>。用命令行的话，<a href="https://code.claude.com/docs/en/setup">官方说明</a>里有一行安装命令。装好后打开，照提示登录。</span><span class="en">Mac, Windows or Linux. If you would rather not use a terminal, take the <a href="https://code.claude.com/docs/en/desktop-quickstart">desktop app</a>. Otherwise the <a href="https://code.claude.com/docs/en/setup">official guide</a> has a one-line install command. Open it and follow the login steps.</span></p>
-<h3>3. <span class="zh">想用手机指挥，再装 Paseo</span><span class="en">To steer it from a phone, add Paseo</span></h3>
-<p><span class="zh"><a href="https://paseo.sh/download">Paseo</a> 是一个开源的遥控器，电脑和手机各装一个。在电脑版的设置里点「Pair Device」，手机扫码就连上了。真正干活的还是那台电脑，所以电脑要开着。配对的二维码就像钥匙，不要发给别人。</span><span class="en"><a href="https://paseo.sh/download">Paseo</a> is an open-source remote control, one app on the computer and one on the phone. Choose “Pair Device” in the settings on the computer and scan the code with the phone. The computer still does the work, so it has to stay on. The pairing code is like a key: do not share it.</span></p>
-<h3>4. <span class="zh">装一个语音输入法，不用打字</span><span class="en">Add a voice keyboard, and stop typing</span></h3>
+<h3>3. <span class="zh">把视频放进一个文件夹，开始说话</span><span class="en">Put the video in a folder and start talking</span></h3>
+<p><span class="zh">告诉它视频在哪、想要什么，先要几秒小样。OpenCV、FFmpeg 这些工具不用自己装，让它装。每支舞的页面开头都有一句提示词，可以直接复制。</span><span class="en">Say where the video is and what you want, and ask for a few seconds first. There is no need to install OpenCV or FFmpeg yourself; let it do that. Every film page here begins with a prompt you can copy.</span></p>
+<h3>4. <span class="zh">抠像太慢，再借一块显卡</span><span class="en">If cutting out is too slow, borrow a graphics card</span></h3>
+<p><span class="zh"><a href="https://colab.research.google.com">Google Colab</a> 可以临时借用显卡，免费的有限额，不保证随时有。这一步不是必须的，可以以后再说。</span><span class="en"><a href="https://colab.research.google.com">Google Colab</a> lends one for a while. The free tier is limited and not always available. This step is optional and can wait.</span></p>
+<p><span class="zh">装的时候卡住了，把屏幕上的字发给 Claude，问它怎么办。</span><span class="en">Stuck while installing? Show Claude the message on the screen and ask.</span></p>
+<h2 id="tips"><span class="zh">Pro Tips：躺着也能剪</span><span class="en">Pro Tips</span></h2>
+<h3 id="phone"><span class="who tool">Pro tip</span> <span class="zh">用手机剪，随时随地</span><span class="en">Edit from your phone, anywhere</span></h3>
+<p><span class="zh"><a href="https://paseo.sh/download">Paseo</a> 是一个开源的遥控器，电脑和手机各装一个。在电脑版的设置里找到自己的电脑，进「Devices」，打开「Relay」，再点「Connect another device」，手机扫码就连上了，出门也能用。真正干活的还是那台电脑，所以电脑要开着。配对的二维码就像钥匙，不要发给别人。</span><span class="en"><a href="https://paseo.sh/download">Paseo</a> is an open-source remote control, one app on the computer and one on the phone. On the computer, open Settings, choose your host and then Devices, turn on Relay, select “Connect another device” and scan the code with the phone. It works away from home, too. The computer still does the work, so it has to stay on. The pairing code is like a key: do not share it.</span></p>
+<h3 id="tailscale"><span class="who tool">Pro tip</span> <span class="zh">人在外面，也能看小样：Tailscale</span><span class="en">Watch the samples when you are out: Tailscale</span></h3>
+<p><span class="zh">AI 做好的小样放在家里电脑的小网页上，出了家门就打不开。<a href="https://tailscale.com/download">Tailscale</a> 是一种只连自己设备的 VPN：电脑和手机都装上，登录同一个账号，在外面也像在家里一样。个人用免费（2026 年 12 月）。装好以后告诉 AI：「小样的链接，用 Tailscale 的地址发给我。」</span><span class="en">The samples sit on a small web page on the computer at home, and outside the house the link does not open. <a href="https://tailscale.com/download">Tailscale</a> is a VPN that connects only your own devices. Install it on the computer and the phone, sign in to the same account on both, and it is as if you had never left home. Personal use is free (December 2026). Then tell the AI: “Send me the links to the samples with the Tailscale address.”</span></p>
+<h3 id="voice"><span class="who tool">Pro tip</span> <span class="zh">装一个语音输入法，动口不动手</span><span class="en">Add a voice keyboard, and stop typing</span></h3>
 <p><span class="zh">我用的是<a href="https://shurufa.doubao.com/">豆包输入法</a>，几乎全程用嘴说，中英文混着说也行。说得啰嗦一点、有几个错字都没关系，Claude 看得懂。人名和专有名词容易听错，发出去之前看一眼。</span><span class="en">I use <a href="https://shurufa.doubao.com/">Doubao Input</a>, a Chinese keyboard, and speak nearly everything, mixing Chinese and English. Rambling and a few wrong words do no harm; Claude understands. Names are often misheard, so glance over them before sending.</span></p>
 <p><span class="zh">别的选择：</span><span class="en">Other choices:</span></p>
 <ul>
@@ -41,11 +49,6 @@
 <li><span class="zh">手机自带的听写：不用装，先试试也行。</span><span class="en">The dictation built into the phone: nothing to install, good for a first try.</span></li>
 </ul>
 <p class="note"><span class="zh">这几款是查资料列的，我们只长期用过豆包。语音一般要传到云端识别，密码和隐私不要用嘴说。</span><span class="en">This list comes from reading; Doubao is the only one we have used for long. Speech is usually sent to the cloud to be recognized, so do not dictate passwords or private matters.</span></p>
-<h3>5. <span class="zh">把视频放进一个文件夹，开始说话</span><span class="en">Put the video in a folder and start talking</span></h3>
-<p><span class="zh">告诉它视频在哪、想要什么，先要几秒小样。OpenCV、FFmpeg 这些工具不用自己装，让它装。每支舞的页面开头都有一句提示词，可以直接复制。</span><span class="en">Say where the video is and what you want, and ask for a few seconds first. There is no need to install OpenCV or FFmpeg yourself; let it do that. Every film page here begins with a prompt you can copy.</span></p>
-<h3>6. <span class="zh">抠像太慢，再借一块显卡</span><span class="en">If cutting out is too slow, borrow a graphics card</span></h3>
-<p><span class="zh"><a href="https://colab.research.google.com">Google Colab</a> 可以临时借用显卡，免费的有限额，不保证随时有。这一步不是必须的，可以以后再说。</span><span class="en"><a href="https://colab.research.google.com">Google Colab</a> lends one for a while. The free tier is limited and not always available. This step is optional and can wait.</span></p>
-<p><span class="zh">装的时候卡住了，把屏幕上的字发给 Claude，问它怎么办。</span><span class="en">Stuck while installing? Show Claude the message on the screen and ask.</span></p>
 <h2><span class="zh">我们的环境</span><span class="en">Our setup</span></h2>
 <dl class="tools">
 <dt><span class="zh">一台家用电脑</span><span class="en">A home computer</span></dt><dd><span class="zh">Linux，16 线程，32 GB 内存，没有独立显卡。写程序、合成、渲染都在它上面。</span><span class="en">Linux, 16 threads, 32 GB of memory, no separate graphics card. Programs, compositing and rendering all run here.</span></dd>
@@ -88,6 +91,8 @@
 <p><span class="zh">显卡一次只借到一块，机器可能中途断掉，还要先把视频传上去。传上去，视频就离开了自己的电脑，所以每次都要先问人。</span><span class="en">We got only one graphics card at a time, the machine may stop halfway, and the video has to be uploaded first. Then it has left your own computer, so the AI should ask a person every time.</span></p>
 <p><span class="zh"><b>一句话：抠像去云端，合成在家里。</b></span><span class="en"><b>In short: cut out in the cloud, put together at home.</b></span></p>
 <p class="note"><a href="../basics/"><span class="zh">哪些是 AI，哪些是工具？</span><span class="en">What is AI, what is a tool?</span></a></p>
+<p style="margin-top:56px"><span class="zh">发好了自己的视频，欢迎跟我分享哦！</span><span class="en">Posted a video of your own? I would love to see it!</span></p>
+<p><a class="btn yours" href="../contribute/"><i>☀️</i><span class="zh">晒晒你的做法</span><span class="en">Show how you did it</span></a></p>
 </main>
 <script src="../shared/site.js?v=87ac99fc"></script>
 </body>

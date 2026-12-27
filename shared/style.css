@@ -23,6 +23,12 @@ p{margin:12px 0}
 .btn.line{background:none;color:var(--ink);border:1px solid var(--ink)}
 /* links to Instagram, in its colours; the yellow stays left of the words, so that they can be read */
 .btn.ig{background:linear-gradient(75deg,#f9b03c 0,#e8562c 9%,#d3265f 38%,#9a2fae 74%,#5f45c9);color:#fff;font-weight:600}
+/* mine: the orange of the fan; yours: the green of the pond */
+.btn.mine,.btn.yours{padding:0 16px;font-size:16px;font-weight:600;color:#fff;transition:transform .15s}
+.btn.mine{background:linear-gradient(100deg,#d23f17,#c93a3a);box-shadow:0 4px 14px #d8431a40}
+.btn.yours{background:linear-gradient(100deg,#0f7f78,#1c7a9a);box-shadow:0 4px 14px #0f7f7840}
+.btn i{font-style:normal;margin-right:7px}
+.btn.mine:active,.btn.yours:active{transform:scale(.96)}
 figure{margin:26px 0}
 figure>img,figure>video,.ba{border-radius:6px;overflow:hidden;background:#ddd6c6}
 figcaption{color:var(--soft);font-size:15px;line-height:1.7;margin-top:10px}
