@@ -30,3 +30,8 @@ document.querySelectorAll(".spell button").forEach(b => b.onclick = async () => 
     document.body.append(t); t.select(); t.setSelectionRange(0, 99999); ok = document.execCommand("copy"); t.remove() }
   b.textContent = ok ? (zh ? "已复制" : "Copied") : (zh ? "请长按文字复制" : "Press and hold the text to copy");
   setTimeout(() => b.innerHTML = old, 1600) });
+// "back to top" at the end of every page
+const main = document.querySelector("main"), foot = main.querySelector("footer"), up = document.createElement("button");
+up.type = "button"; up.className = "totop"; up.innerHTML = '<span class="zh">↑ 回到顶端</span><span class="en">↑ Back to top</span>';
+up.onclick = () => scrollTo({ top: 0, behavior: still ? "instant" : "smooth" });
+foot ? foot.before(up) : main.append(up);
