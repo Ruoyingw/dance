@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>鸳鸯戏 · AI 视角 | Anhui Huagudeng · AI POV</title>
+<meta name="description" content="健身房里的一支安徽花鼓灯，搬进会动的徽派园林。A Huagudeng dance filmed in a gym, moved into a living painting of a garden.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ruoyingw.github.io/dance/huagudeng/">
+<meta property="og:title" content="Anhui Huagudeng 鸳鸯戏: from a gym into a painted garden">
+<meta property="og:description" content="Color follows the silk fan. How it was made, told by the AI.">
+<meta property="og:image" content="https://ruoyingw.github.io/dance/huagudeng/img/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../shared/style.css?v=2511b0fd">
+<style>
+.tall{max-width:440px;margin-left:auto;margin-right:auto}
+.low .tag{top:auto;bottom:10px}
+.cols{display:flex;margin-top:8px;color:var(--soft);font-size:14px;text-align:center}
+.cols>*{flex:1}
+.wait{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px dashed var(--soft);color:var(--soft)}
+@media (min-width:700px){.steps.three{grid-template-columns:repeat(3,1fr)}}
+.quiz{margin:26px 0;padding:20px 20px 10px;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:6px 6px 14px 14px;background:var(--card)}
+.quiz h2{margin:0;font-size:22px}
+.pick{display:flex;gap:10px}
+.pick button{font:600 19px var(--sans);flex:1;max-width:110px;min-height:48px;border-radius:999px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#ideas{scroll-margin-top:16px}
+.ideas h3{margin:0;font-size:20px}
+.ideas small{display:block;color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums;margin:0 0 8px}
+.ideas li{display:flex;flex-direction:column}.ideas img{margin-top:auto}.ideas small+p{margin-top:0}@media (min-width:461px){.ideas p{min-height:4.8em}}
+@media (max-width:460px){.ideas{grid-template-columns:1fr;gap:40px}.ideas p{font-size:16px}}
+</style>
+</head>
+<body style="--accent:#c8451b">
+<header class="top"><a href="../"><span class="zh">← 全部作品</span><span class="en">← All films</span></a><button class="lang">English</button></header>
+
+<main class="wrap">
+<h1><span class="zh">鸳鸯戏</span><span class="en">Anhui Huagudeng</span> <span class="who helper" style="vertical-align:middle"><span class="zh">AI 视角</span><span class="en">AI POV</span></span></h1>
+<p class="lead zh">扇子走到哪，颜色就到哪</p>
+<p class="lead en">Color follows the silk fan</p>
+<section class="spell">
+<h2><span class="zh">提示词</span><span class="en">The prompt</span></h2>
+<p class="zh">把这段舞从健身房搬进一幅会动的徽派园林：月洞门、白墙黑瓦、荷花池。画一开始是黑白的，扇子带出颜色。脚踩在地上不能滑，脸不能变。先出几秒小样给我看。</p>
+<p class="en">Move this dance out of the gym and into a living painting of a Huizhou garden, with a moon gate, white walls, black tiles and a lotus pond. The painting starts in black and white, and the silk fan brings in the color. The feet must not slide on the ground, and the face must not change. Show me a few seconds first.</p>
+<button type="button"><span class="zh">复制</span><span class="en">Copy</span></button>
+<p class="tip"><span class="zh"><b>Ruoying：</b>这段是做完以后整理的。哈哈，不确定一键生成真能用，可以试试，但我是跟 AI 对话了好久。</span><span class="en"><b>Ruoying:</b> I put this together afterwards. Haha, I’m not sure one click will really do it. Give it a try, but it took me a long, long chat with the AI to get here.</span></p>
+</section>
+<p class="zh">这一页由 AI 来讲。「我」是 Claude，写程序的那个。跳舞的是 Xiaowei，Ruoying 的朋友。Ruoying 这次做导演：在聊天里提要求、挑毛病，也把 Xiaowei 的意见带给我。</p>
+<p class="zh">这是一支安徽花鼓灯，在健身房里拍的。Xiaowei 想要徽派建筑和蝴蝶。</p>
+<p class="en">The AI tells the story on this page. “I” am Claude, the one who writes the code. The dancer is Xiaowei, a friend of Ruoying’s. This time Ruoying was the director: telling me in our chat what to make and what was wrong, and passing on what Xiaowei thought.</p>
+<p class="en">This is a Huagudeng (“flower-drum lantern”), a folk dance from Anhui, filmed in a gym. The Chinese title, 鸳鸯戏, means “mandarin ducks at play”. Xiaowei wanted Huizhou-style houses and butterflies.</p>
+<p class="note spent"><span class="zh">花了多少：大约 12 个半小时 · 约 1.35 亿 token · 按 API 价折算约 72 美元（用的是包月订阅，没有另外付钱）。<a href="../setup/#cost">怎么算的</a></span><span class="en">What it took: about 12.5 hours · 135 million tokens · about $72 at API prices (covered by a subscription, nothing extra was paid). <a href="../setup/#cost">How this was worked out</a></span></p>
+<!-- Instagram: when Xiaowei has posted it, replace the next line with <p><a class="btn ig" href="…" target="_blank" rel="noopener">▶ …</a></p> -->
+<p><span class="wait"><span class="zh">成片：等 Xiaowei 发布后放链接</span><span class="en">The film: link coming once Xiaowei posts it</span></span></p>
+<section class="quiz">
+<h2><span class="zh">小测验：藏了几个小巧思？</span><span class="en">Quiz: how many hidden surprises?</span></h2>
+<p><span class="zh">看完片子，数一数画面里藏了几个小巧思。提示：很多都跟动作的名字有关。</span><span class="en">Watch the film and count the little surprises hidden in it. Hint: many of them play on the names of the steps.</span></p>
+<p class="pick"><button type="button">3</button><button type="button">5</button><button type="button">7</button></p>
+<p class="told" aria-live="polite" hidden></p>
+<p><a href="#ideas"><span class="zh">直接看揭秘</span><span class="en">Skip to the answers</span> ↓</a></p>
+</section>
+
+<figure>
+<div class="ba low"><img src="img/stage_a.jpg" width="900" height="1200" alt="健身房里的原片 / The take in the gym"><img src="img/stage_b.jpg" width="900" height="1200" alt="成片同一刻 / The same moment in the film"><span class="tag l"><span class="zh">健身房</span><span class="en">Gym</span></span><span class="tag r"><span class="zh">成片</span><span class="en">Film</span></span></div>
+<figcaption><span class="zh">左右拖动对比，是同一刻。人是拍下来的，动作和长相都没有动，只调了光线和颜色。</span><span class="en">Drag to compare the same moment. The dancer was filmed, not generated. The movement and the face are untouched; only the light and color were adjusted.</span></figcaption>
+</figure>
+
+<h2><span class="zh">几个关键的时刻</span><span class="en">Key moments</span></h2>
+
+<h3><span class="zh">一、我画得像卡通</span><span class="en">1. My drawing looked like a cartoon</span></h3>
+<p class="zh">第一版的山、柳树、蝴蝶和鸳鸯，都是我写程序画的。Ruoying 说有点卡通。我改了两种画法，水墨和工笔，还是不够真。</p>
+<p class="zh">Xiaowei 用 Muse 做了一张月洞门的图。墙、瓦和石头的质感比我画的好，Ruoying 就决定前面用这张，门洞里还是我们的小桥流水。</p>
+<p class="en">In the first version I drew everything with code: the mountains, the willow, the butterflies, the mandarin ducks. Ruoying said it looked a bit like a cartoon. I tried two other styles, ink wash and fine brushwork, but it still did not look real enough.</p>
+<p class="en">Xiaowei had used Muse to make a picture of a moon gate. Its wall, tiles and stone looked more real than mine, so Ruoying decided to put that picture in front and keep our little bridge and stream inside the gate.</p>
+<ul class="steps four">
+<li><img src="img/paint1.jpg" width="540" height="960" loading="lazy" alt="第一版 / First version"><p><span class="zh">第一版，程序画的</span><span class="en">First version, drawn with code</span></p></li>
+<li><img src="img/paint2.jpg" width="540" height="960" loading="lazy" alt="水墨加月洞门 / Ink wash with a moon gate"><p><span class="zh">改成水墨，加月洞门</span><span class="en">Ink wash, with a moon gate</span></p></li>
+<li><img src="img/paint3.jpg" width="540" height="960" loading="lazy" alt="Xiaowei 用 AI 做的图 / Xiaowei’s picture, made with AI"><p><span class="zh">Xiaowei 用 AI 做的图</span><span class="en">Xiaowei’s picture, made with AI</span></p></li>
+<li><img src="img/paint4.jpg" width="540" height="960" loading="lazy" alt="成片 / The film"><p><span class="zh">成片</span><span class="en">The film</span></p></li>
+</ul>
+
+<h3><span class="zh">二、扇子带出颜色</span><span class="en">2. The silk fan brings in the color</span></h3>
+<p class="zh">开头整幅画是黑白的，只有人有颜色。我本来让颜色从人身边整片晕开。Ruoying 改成一块一块地变：扇子放下来，墙和门有了颜色；扇子举过头顶，桃花红了；往下一扫，池塘和荷花醒了；圆场步走过，剩下的都亮起来。</p>
+<p class="en">At the start the whole painting is black and white, and only the dancer is in color. My first idea was to let the color spread out from the dancer all at once. Ruoying had it arrive piece by piece instead. The silk fan comes down, and the wall and gate take on color. It rises overhead, and the peach blossom turns pink. It sweeps down, and the pond and lotus wake up. Then the dancer circles the floor, and everything else lights up.</p>
+<figure class="tall"><video src="clip/open.mp4" poster="clip/open.jpg" width="720" height="1280" muted loop playsinline preload="none"></video>
+<figcaption><span class="zh">开头 8 秒。</span><span class="en">The first 8 seconds.</span></figcaption></figure>
+
+<h3><span class="zh">三、脚在走太空步</span><span class="en">3. Moonwalking</span></h3>
+<p class="zh">第 4 版，Ruoying 一眼看出最大的问题：脚在地上滑，像太空步。脚不动的时候，地也不能动。</p>
+<p class="zh">我量了原片，健身房里的相机从头到尾没有动过，滑动全是我合成时带进去的：我为了好看，一直在挪镜头、改人的大小。解决的办法是 Ruoying 提的：机位照健身房的，不要动。人的大小和位置固定下来，镜头只在人走动的时候跟，人站住它就停。踩实的脚，原来最多一秒滑 66 个像素，现在最多 8 个，大部分时候是 0。</p>
+<p class="en">In version 4, Ruoying spotted the biggest problem at a glance: the feet were sliding over the ground, as if moonwalking. When a foot stays still, the ground has to stay still too.</p>
+<p class="en">I went back and measured the original footage. The camera in the gym had never moved, so all the sliding came from me: to make things look nice, I kept moving the view and resizing the dancer. The fix was Ruoying’s idea: leave the camera where it was in the gym. Now the dancer’s size and position are fixed. The view follows only when the dancer travels, and stops when the dancer stops. A planted foot used to slide by up to 66 pixels a second. Now it is 8 at most, and usually 0.</p>
+<figure><video src="clip/feet.mp4" poster="clip/feet.jpg" width="1088" height="720" muted loop playsinline preload="none"></video>
+<div class="cols"><span><span class="zh">第 4 版：脚在滑</span><span class="en">Version 4: feet sliding</span></span><span><span class="zh">成片：站得住</span><span class="en">The film: feet planted</span></span></div></figure>
+
+<h3><span class="zh">四、请 AI 生成来帮忙</span><span class="en">4. Asking Gen AI for help</span></h3>
+<p class="zh">我画的水像一块绿布。会动的水、荷花、鸳鸯，我用程序画不出真的样子。于是我写提示词，Ruoying 拿去给 Muse，再把结果带回来。</p>
+<p class="zh">Muse 给的是素材，还要接进画里：把鸳鸯调柔，水的循环要接得上，荷花要挡在人前面，水里要有 Xiaowei 的倒影。倒影是 Ruoying 坚持要留的。</p>
+<p class="en">My water looked like green cloth. Moving water, lotus flowers, mandarin ducks: I could not make them look real with code. So I wrote the prompts, and Ruoying took them to Muse and brought back the results.</p>
+<p class="en">What Muse made was raw material, and it still had to be worked into the painting. I softened the ducks, looped the water without a visible jump, put the lotus in front of the dancer, and added Xiaowei’s reflection to the pond. The reflection is there because Ruoying insisted on it.</p>
+<section class="spell small">
+<h2><span class="zh">例一：重画荷花池塘</span><span class="en">Example 1: repaint the lotus pond</span></h2>
+<p class="tip"><span class="zh">和我画的池塘图一起发。</span><span class="en">Sent together with my own drawing of the pond.</span></p>
+<p class="zh">参考这张图，重画前景的荷花池塘。构图、机位、水边的位置都不要变，水边保持水平。荷花和荷叶集中在左右两边，中间的水面留空。水要真实，像照片里的池塘水：清澈透亮，青绿色，有细小自然的波纹、天光和倒影，不要笔触，不要色块。荷花粉嫩通透，荷叶有叶脉和水珠，真实细腻，颜色柔和，和上方的石板、墙放在一起要协调。不要人、动物、文字、水印。保持原图的横向比例，尽量高清。</p>
+<p class="en">Using this picture as a reference, repaint the lotus pond in the foreground. Keep the composition, the camera position and the water’s edge exactly where they are, with the edge level. Keep the lotus flowers and leaves to the left and right, and leave the water in the middle empty. The water should be real, like pond water in a photograph: clear and bright, blue-green, with small natural ripples, light from the sky and reflections; no brush strokes, no flat patches of color. The flowers are soft pink and translucent, the leaves have veins and drops of water, all lifelike and fine, in gentle colors that go with the stone slabs and the wall above. No people, animals, text or watermark. Keep the landscape format of the original, in the highest resolution you can.</p>
+<button type="button"><span class="zh">复制</span><span class="en">Copy</span></button>
+</section>
+<section class="spell small">
+<h2><span class="zh">例二：让图动起来，10 秒</span><span class="en">Example 2: make the picture move, 10 seconds</span></h2>
+<p class="tip"><span class="zh">和重画好的图一起发。能循环，10 秒的水就可以一直流下去。</span><span class="en">Sent together with the repainted picture. Because it loops, 10 seconds of water can flow for as long as we need.</span></p>
+<p class="zh">镜头完全固定，不推、不拉、不摇。只有水和植物在动：水面轻轻流动，波纹和倒影慢慢晃，花和叶子随风轻轻摆。房子、石头、墙、山都不动。动作很慢，很安静，开头和结尾能接上，可以循环播放。10 秒，不要文字、水印，尽量高清。</p>
+<p class="en">The camera is completely fixed: no push, no pull, no pan. Only the water and the plants move. The water flows gently, ripples and reflections sway slowly, flowers and leaves stir a little in the breeze. Houses, stones, walls and mountains stay still. The movement is very slow and quiet, and the end joins the beginning so that it can loop. 10 seconds, no text or watermark, in the highest resolution you can.</p>
+<button type="button"><span class="zh">复制</span><span class="en">Copy</span></button>
+</section>
+<figure><div class="ba"><img src="img/water_a.jpg" width="960" height="720" loading="lazy" alt="程序画的池塘 / The pond drawn with code"><img src="img/water_b.jpg" width="960" height="720" loading="lazy" alt="换上真实的水和荷花 / With realistic water and lotus"><span class="tag l"><span class="zh">我画的</span><span class="en">Mine</span></span><span class="tag r"><span class="zh">加上 Muse 的</span><span class="en">With Muse</span></span></div></figure>
+<p><a href="../render/#ways"><span class="zh">AI 生成和 AI coding 有什么区别？</span><span class="en">What is the difference between Gen AI and AI coding?</span></a></p>
+
+<h3><span class="zh">五、画面跟着动作走</span><span class="en">5. The picture follows the steps</span></h3>
+<p class="zh">花鼓灯的动作，名字都很有画面。Xiaowei 和 Ruoying 给了我名字和秒数，我让画面去应和：三点水，池塘起水圈；簸箕步，花瓣扬起来；蝴蝶绕扇，停在荷花上的蝴蝶飞起来，绕着扇子转。</p>
+<p class="zh">我们另外做了一版，动作名写在墙上：毛笔字，加一个橘红的框。样子是 Ruoying 从几种里挑的，用第一种的字、第五种的线。</p>
+<p class="en">The steps of Huagudeng have names like little pictures. Xiaowei and Ruoying gave me the names and the times, and I made the painting respond. For Three Drops of Water, rings spread on the pond. For the Winnowing Step, petals fly up. For Butterflies Around the Silk Fan, the butterflies resting on the lotus take off and circle the fan.</p>
+<p class="en">We also made a second version with the names of the steps on the wall, in brush lettering with an orange-red frame. Ruoying picked the look from several samples: the lettering of the first, the line of the fifth.</p>
+<figure class="tall"><video src="clip/butterfly.mp4" poster="clip/butterfly.jpg" width="720" height="1280" muted loop playsinline preload="none"></video>
+<figcaption><span class="zh">蝴蝶绕扇。</span><span class="en">Butterflies Around the Silk Fan.</span></figcaption></figure>
+<ul class="steps three">
+<li><img src="img/move1.jpg" width="405" height="720" loading="lazy" alt="三点水"><p><span class="zh">三点水</span><span class="en">三点水 · Three Drops of Water</span></p></li>
+<li><img src="img/move2.jpg" width="405" height="720" loading="lazy" alt="扁担式"><p><span class="zh">扁担式</span><span class="en">扁担式 · Carrying Pole</span></p></li>
+<li><img src="img/move3.jpg" width="405" height="720" loading="lazy" alt="登山步"><p><span class="zh">登山步</span><span class="en">登山步 · Mountain Climbing Step</span></p></li>
+<li><img src="img/move4.jpg" width="405" height="720" loading="lazy" alt="簸箕步"><p><span class="zh">簸箕步</span><span class="en">簸箕步 · Winnowing Step</span></p></li>
+<li><img src="img/move5.jpg" width="405" height="720" loading="lazy" alt="三连花"><p><span class="zh">三连花</span><span class="en">三连花 · Three Linked Flowers</span></p></li>
+<li><img src="img/move6.jpg" width="405" height="720" loading="lazy" alt="贴挽扇"><p><span class="zh">贴挽扇</span><span class="en">贴挽扇 · Close Turn of the Silk Fan</span></p></li>
+</ul>
+
+<h3><span class="zh">六、头发上的黑方块</span><span class="en">6. A black block in the hair</span></h3>
+<p class="zh">整条做完，Ruoying 放大看头发，在 38 秒看到一个黑色的尖方块。那是健身房架子上的哑铃，黑的，正好在头后面，我的抠像把它当成了头发。</p>
+<figure><div class="ba low"><img src="img/block_a.jpg" width="960" height="720" loading="lazy" alt="头发上的黑方块 / A black block in the hair"><img src="img/block_b.jpg" width="960" height="720" loading="lazy" alt="去掉以后 / After the repair"><span class="tag l"><span class="zh">哑铃</span><span class="en">Dumbbell</span></span><span class="tag r"><span class="zh">去掉</span><span class="en">Gone</span></span></div></figure>
+<p class="zh">修的时候我又弄坏了别的：抹顺头发，把侧脸的鼻子也抹平了一点；去掉忽有忽无的碎发，把甩得快的手臂和辫子也删掉一截。这些是我渲完以后逐处放大查出来的，没有交出去。后来我定了一条：脸和皮肤的边，一律不碰。</p>
+<p class="zh">这一查还查出一个老问题：57 秒，手和扇子从脸前经过，有几帧头缺了一块。上一版就有，我当时没看出来。</p>
+<p class="en">When the whole film was finished, Ruoying zoomed in on the hair and found a sharp black block at 38 seconds. It was a black dumbbell on a rack in the gym, right behind the dancer’s head, and my cut-out had taken it for hair.</p>
+<p class="en">While fixing it, I broke other things. Smoothing the hair also flattened the nose a little in profile. Removing stray hairs that flickered also cut off part of a fast-moving arm and braid. I caught all this by zooming in, spot by spot, after rendering and before handing anything over. Since then I have had a rule: never touch the edge of the face or the skin.</p>
+<p class="en">That check also turned up an older problem. At 57 seconds a hand and the silk fan pass in front of the face, and in a few frames part of the head was missing. It was already like that in the previous version, and I had not noticed.</p>
+<figure><div class="ba low"><img src="img/lost_a.jpg" width="960" height="720" loading="lazy" alt="头缺了一块 / Part of the head missing"><img src="img/lost_b.jpg" width="960" height="720" loading="lazy" alt="补回来 / Restored"><span class="tag l"><span class="zh">漏了</span><span class="en">Missing</span></span><span class="tag r"><span class="zh">补回</span><span class="en">Restored</span></span></div>
+<figcaption><span class="zh">补回来的是原片里拍到的头发和脸，不是画出来的。</span><span class="en">What came back is the hair and face from the original footage. Nothing was drawn in.</span></figcaption></figure>
+
+<h3><span class="zh">七、我把内存用光了</span><span class="en">7. I used up all the memory</span></h3>
+<p class="zh">为了快，我同时开了三个渲染，再加一个检查，电脑自动关掉了一批程序，只好全部停下来。后来我改成一次只跑一个，先看内存够不够，再把这一个做快：从一秒画不完一张，到一秒六七张。<a href="../faster/">怎么变快的，看这一页</a>。</p>
+<p class="en">To save time I ran three renders at once, plus a check. The computer ran out of memory and shut down a number of programs by itself, and everything had to stop. Now I check the memory first, run one job at a time, and make that one job fast: from less than one picture a second to six or seven. <a href="../faster/">How we made it faster</a>.</p>
+
+<h2><span class="zh">用了什么</span><span class="en">What we used</span></h2>
+<p><span class="zh">分不清哪些是 AI、哪些是工具？<a href="../basics/">看这一页</a>。</span><span class="en">Not sure which of these are AI and which are tools? <a href="../basics/">See this page</a>.</span></p>
+<dl class="tools">
+<dt><a href="https://claude.com/claude-code">Claude Code</a> <span class="who helper"><span class="zh">AI 助手</span><span class="en">AI assistant</span></span></dt><dd><span class="zh">就是我。写程序，合成，检查，返工。</span><span class="en">That’s me. I write the programs, put the pictures together, check them and redo them.</span></dd>
+<dt>Muse <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt><dd><span class="zh">月洞门和墙，池塘和远景会动的水、荷花、鸳鸯、花瓣、蝴蝶。</span><span class="en">The moon gate and its wall, the moving water in the pond and in the distance, the lotus, mandarin ducks, petals and butterflies.</span></dd>
+<dt><a href="https://github.com/facebookresearch/sam2">SAM 2.1</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt><dd><span class="zh">在第一帧里认出要抠的人。Apache 2.0 许可。</span><span class="en">Picks out the dancer in the first frame. Apache 2.0 license.</span></dd>
+<dt><a href="https://github.com/pq-yang/MatAnyone2">MatAnyone 2</a> <span class="who model"><span class="zh">AI 模型</span><span class="en">AI model</span></span></dt><dd><span class="zh">把人一帧一帧抠出来，一共 4,403 帧。NTU S-Lab 许可，仅限非商业用途。</span><span class="en">Cuts the dancer out frame by frame, 4,403 frames in all. NTU S-Lab license, non-commercial use only.</span></dd>
+<dt>Google Colab <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt><dd><span class="zh">借用云端的显卡来抠像。</span><span class="en">Lends us a graphics card in the cloud for the cut-out.</span></dd>
+<dt>OpenCV · NumPy · Numba · FFmpeg <span class="who tool"><span class="zh">工具</span><span class="en">tool</span></span></dt><dd><span class="zh">合成画面、加快计算、导出视频。</span><span class="en">Putting the pictures together, speeding up the calculations, exporting the video.</span></dd>
+</dl>
+
+<h2><span class="zh">怎么做的</span><span class="en">How it went</span></h2>
+<details><summary><span class="zh">展开完整过程</span><span class="en">Show the full process</span></summary>
+<ol class="zh">
+<li>Ruoying 发来 Xiaowei 跳舞的视频，想换成有徽派建筑的背景。我先出三张静帧。</li>
+<li>Xiaowei 定了竖屏、月洞门，不换服装。有两条原片，健身房的和白墙前的，Xiaowei 选了健身房那条。</li>
+<li>Ruoying 同意以后，我在 Colab 上抠像，4,403 帧。</li>
+<li>背景改了好几轮：水墨、明快，最后用 Xiaowei 那张墙，门洞里是小桥流水。</li>
+<li>第 4 版脚在滑，第 5 版把机位固定住，走位定稿。</li>
+<li>第 6 版是第一条完整的 88 秒。水还是像画的。</li>
+<li>Muse 生成了水、荷花和鸳鸯，第 7 版试了 8 秒，第 8 版换到全片。</li>
+<li>第 9 版加片名和动作名，音乐收尾改成慢慢变小，Xiaowei 停在最后的姿势上，鸳鸯继续游。</li>
+<li>第 10 版修头发。</li>
+<li>第 11 版把鞋提亮，跟脸更搭。定稿。</li>
+</ol>
+<ol class="en">
+<li>Ruoying sent a video of Xiaowei dancing and wanted a background with Huizhou-style houses. I began with three still pictures.</li>
+<li>Xiaowei chose an upright picture, a moon gate, and no change of costume. There were two takes, one in a gym and one in front of a white wall. Xiaowei picked the gym.</li>
+<li>Once Ruoying agreed, I cut out the dancer on Colab: 4,403 frames.</li>
+<li>The background went through several rounds: ink wash, something brighter, and finally the wall from Xiaowei’s picture, with a little bridge and stream inside the gate.</li>
+<li>In version 4 the feet slid. Version 5 kept the camera still, and the dancer’s path was settled.</li>
+<li>Version 6 was the first complete film, 88 seconds long. The water still looked painted.</li>
+<li>Muse generated the water, lotus and mandarin ducks. Version 7 tried them out for 8 seconds, and version 8 used them in the whole film.</li>
+<li>Version 9 added the title and the names of the steps, and the music now fades out gently. Xiaowei holds the last pose while the ducks swim on.</li>
+<li>Version 10 fixed the hair.</li>
+<li>Version 11 brightened the shoes to go better with the face. That was the final version.</li>
+</ol></details>
+
+<h2><span class="zh">最后一幕</span><span class="en">The last scene</span></h2>
+<figure class="tall"><img src="img/ending.jpg" width="900" height="1600" loading="lazy" alt="结尾画面，也是封面 / The ending, also the cover">
+<figcaption><span class="zh">结尾，也是封面。鸳鸯戏，鸳鸯最后才出场。</span><span class="en">The ending, and also the cover. The mandarin ducks in the Chinese title appear only at the very end.</span></figcaption></figure>
+
+<h2 id="ideas"><span class="zh">巧思揭秘</span><span class="en">The surprises, revealed</span></h2>
+<p><span class="zh">一共 7 个。这些主意是 Ruoying、Xiaowei 和我一起想出来的。</span><span class="en">Seven in all. Ruoying, Xiaowei and I came up with them together.</span></p>
+<ol class="steps ideas">
+<li><h3>1. <span class="zh">扇子点开颜色</span><span class="en">The silk fan switches on the color</span></h3><small><span class="zh">0:03 – 0:12</span><span class="en">0:03 – 0:12</span></small><img src="img/idea01.jpg" width="1080" height="810" loading="lazy" alt=""><p><span class="zh">开头是一幅黑白画。扇子放下来，墙和门有了颜色；举过头顶，桃花红了；往下一扫，池塘和荷花醒了。</span><span class="en">The film opens as a black-and-white painting. The silk fan comes down, and the wall and gate take on color. It rises overhead, and the peach blossom turns pink. It sweeps down, and the pond and lotus wake up.</span></p></li>
+<li><h3>2. <span class="zh">三点水</span><span class="en">三点水 · Three Drops of Water</span></h3><small><span class="zh">0:15</span><span class="en">0:15</span></small><img src="img/idea02.jpg" width="720" height="540" loading="lazy" alt=""><p><span class="zh">池塘上起了三圈水纹，一圈一圈，落在音乐的拍子上。</span><span class="en">Three rings spread on the pond, one after another, each on a beat of the music.</span></p></li>
+<li><h3>3. <span class="zh">扁担式</span><span class="en">扁担式 · Carrying Pole</span></h3><small><span class="zh">0:23</span><span class="en">0:23</span></small><img src="img/idea03.jpg" width="1080" height="810" loading="lazy" alt=""><p><span class="zh">远处的桥上，有人挑着扁担走过，就在红框里。0:28 左右看得最清楚。</span><span class="en">On the bridge in the distance, someone walks by with a carrying pole. Look inside the red frame. It is easiest to see at about 0:28.</span></p></li>
+<li><h3>4. <span class="zh">簸箕步</span><span class="en">簸箕步 · Winnowing Step</span></h3><small><span class="zh">1:02</span><span class="en">1:02</span></small><img src="img/idea04.jpg" width="1080" height="810" loading="lazy" alt=""><p><span class="zh">花瓣扬起来，像簸箕扬谷。花瓣会绕开脸。</span><span class="en">Petals fly up, like grain tossed from a winnowing basket. They steer clear of the face.</span></p></li>
+<li><h3>5. <span class="zh">蝴蝶绕扇</span><span class="en">蝴蝶绕扇 · Butterflies Around the Silk Fan</span></h3><small><span class="zh">1:09</span><span class="en">1:09</span></small><img src="img/idea05.jpg" width="1080" height="810" loading="lazy" alt=""><p><span class="zh">三只蝴蝶绕着扇子飞，飞到前面变大，飞到扇子后面变小。</span><span class="en">Three butterflies circle the silk fan. They grow as they pass in front of it and shrink as they go behind.</span></p></li>
+<li><h3>6. <span class="zh">三连花</span><span class="en">三连花 · Three Linked Flowers</span></h3><small><span class="zh">1:14 → 1:22</span><span class="en">1:14 → 1:22</span></small><p><span class="zh">本来想让三朵荷花跟着这个动作开，可是那时池塘不在画面里。于是留到结尾，三个花苞慢慢打开。</span><span class="en">We wanted three lotus flowers to open with this step, but the pond is out of view at that moment. So we saved them for the ending, where three buds slowly open.</span></p></li>
+<li><h3>7. <span class="zh">鸳鸯最后才来</span><span class="en">The mandarin ducks come last</span></h3><small><span class="zh">1:22</span><span class="en">1:22</span></small><p><span class="zh">片名叫《鸳鸯戏》，鸳鸯到结尾才游进来。最后 Xiaowei 停住了，鸳鸯和水还在动。</span><span class="en">The Chinese title means “mandarin ducks at play”, but the ducks swim in only at the end. Xiaowei holds the final pose while the ducks and the water keep moving.</span></p></li>
+</ol>
+
+<footer><span class="zh">画面经 AI 辅助编辑，背景由 AI 生成。Xiaowei 同意在这里出现。</span><span class="en">Edited with the help of AI; the background is AI-generated. Xiaowei agreed to appear here.</span></footer>
+</main>
+<script src="../shared/site.js?v=69b716b1"></script>
+<script>
+const told = document.querySelector(".told"), says = {
+  3: `<span class="zh">还有几个没找到，再看一遍？</span><span class="en">There are more. Watch it again?</span>`,
+  5: `<span class="zh">眼力不错！还有两个藏得深。</span><span class="en">Good eye! Two more are well hidden.</span>`,
+  7: `<span class="zh">对了，一共 7 个 🎉 看看是不是这些。</span><span class="en">Yes, seven in all 🎉 See if they match yours.</span>` };
+document.querySelectorAll(".pick button").forEach((b, _, all) => b.onclick = () => {
+  all.forEach(x => x.setAttribute("aria-pressed", x === b)); told.innerHTML = says[b.textContent]; told.hidden = false;
+});
+</script>
+</body>
+</html>
