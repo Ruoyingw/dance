@@ -23,6 +23,8 @@ p{margin:12px 0}
 .btn.line{background:none;color:var(--ink);border:1px solid var(--ink)}
 /* links to Instagram, in its colours; the yellow stays left of the words, so that they can be read */
 .btn.ig{background:linear-gradient(75deg,#f9b03c 0,#e8562c 9%,#d3265f 38%,#9a2fae 74%,#5f45c9);color:#fff;font-weight:600}
+/* Douyin: black with its cyan and red at the edges */
+.btn.dy{background:#161823;color:#fff;font-weight:600;box-shadow:-2px -1px 0 #25f4ee,2px 1px 0 #fe2c55}
 /* mine: the orange of the fan; yours: the green of the pond */
 .btn.mine,.btn.yours{padding:0 16px;font-size:16px;font-weight:600;color:#fff;transition:transform .15s}
 .btn.mine{background:linear-gradient(100deg,#d23f17,#c93a3a);box-shadow:0 4px 14px #d8431a40}
@@ -80,6 +82,8 @@ footer{margin:90px 0 40px;padding-top:20px;border-top:1px solid var(--line);colo
 .spell h2{margin:0;font-size:17px;color:#e8c987}
 .spell p{margin:8px 0 14px;font-family:var(--serif);font-size:20px;line-height:1.7}
 .spell .tip{margin:14px 0 0;font-family:inherit;font-size:15px;line-height:1.6;opacity:.8}
+/* Ruoying speaking, below the box: only what can be copied stays inside it */
+.same{font-size:16px;line-height:1.75;margin:8px 0 0}.spell+.same{margin-top:-14px}.same+:not(.same){margin-top:30px}
 .spell button{font:inherit;font-size:16px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #fff6;background:none;color:inherit;cursor:pointer}
 /* prompts quoted inside a page: a white box with a blue line, not the dark card at the top */
 .spell.small{background:none;color:inherit;padding:0;border-radius:0}
