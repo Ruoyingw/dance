@@ -25,6 +25,8 @@ p{margin:12px 0}
 .btn.ig{background:linear-gradient(75deg,#f9b03c 0,#e8562c 9%,#d3265f 38%,#9a2fae 74%,#5f45c9);color:#fff;font-weight:600}
 /* Douyin: black with its cyan and red at the edges */
 .btn.dy{background:#161823;color:#fff;font-weight:600;box-shadow:-2px -1px 0 #25f4ee,2px 1px 0 #fe2c55}
+/* two links side by side: on a phone they shrink together and stay on one line */
+@media(max-width:519px){.pair{display:flex;gap:8px}.pair .btn{margin:6px 0;padding:0 2.5vw;font-size:min(3.5vw,17px);white-space:nowrap}}
 /* mine: the orange of the fan; yours: the green of the pond */
 .btn.mine,.btn.yours{padding:0 16px;font-size:16px;font-weight:600;color:#fff;transition:transform .15s}
 .btn.mine{background:linear-gradient(100deg,#d23f17,#c93a3a);box-shadow:0 4px 14px #d8431a40}
