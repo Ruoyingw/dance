@@ -74,8 +74,10 @@ details li{margin:10px 0}
 .work h3{font-size:26px;margin:12px 0 0}
 .work p{margin:2px 0;color:var(--soft);font-size:15px}
 .totop{display:block;margin:56px auto 40px;font:inherit;font-size:16px;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--blue);cursor:pointer}
-.totop+footer{margin-top:0}
+footer+.totop{margin-top:32px}
 footer{margin:90px 0 40px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+/* pages that end with the process notes: their bottom line is enough */
+main+.wrap>footer{margin-top:0;padding-top:0;border-top:0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* the one sentence to give another agent; first thing on every film page */
 .spell{margin:22px 0 30px;padding:18px 20px 20px;border-radius:14px;background:var(--ink);color:var(--paper)}
